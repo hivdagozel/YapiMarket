@@ -1,0 +1,18 @@
+@model YapiMarket.Application.Catalog.ProductDetails
+@if (Model.Product.PaintGroup is not null && Model.Colors is { Count: > 0 })
+{
+    <section class="paint-options" aria-label="Boya markası ve renk kartelası">
+        <form asp-controller="Products" asp-action="Details" asp-route-id="" method="get" class="paint-brand-form">
+            <label for="paint-brand">Boya markası</label>
+            <div><select id="paint-brand" name="id" data-submit-on-change>@foreach (var brand in Model.PaintBrands ?? []) { <option value="@brand.ProductId" selected="@(brand.Brand == Model.Product.Brand)">@brand.Brand</option> }</select><button class="button-secondary" type="submit">Seç</button></div>
+        </form>
+        <div class="paint-selection"><span>Seçili renk</span><strong><i style="background-color:@Model.Product.ColorHex" aria-hidden="true"></i>@Model.Product.ColorName</strong><small>Renk kodu: @Model.Product.ColorCode</small></div>
+        <fieldset><legend>@Model.Product.Brand — @Model.Product.PaintType Renk Kartelası</legend><div class="paint-swatches">
+        @foreach (var color in Model.Colors)
+        {
+            <a asp-controller="Products" asp-action="Details" asp-route-id="@color.Id" class="paint-swatch @(color.Id == Model.Product.Id ? "selected" : "")" aria-current="@(color.Id == Model.Product.Id ? "true" : null)" aria-label="@color.ColorName, renk kodu @color.ColorCode" title="@color.ColorName — @color.ColorCode"><span style="background-color:@color.ColorHex" aria-hidden="true">@(color.Id == Model.Product.Id ? "✓" : "")</span><small>@color.ColorName</small></a>
+        }
+        </div></fieldset>
+        <p class="paint-color-note">Mağazamızdaki renk seçenekleridir. Ekrandaki tonlar ışık ve ekran ayarlarına göre farklı görünebilir.</p>
+    </section>
+}

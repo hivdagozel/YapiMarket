@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] · YapıMarket</title>
+    <link rel="stylesheet" href="~/fonts/stitch/fonts.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/account.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/cart.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/commerce.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/stitch.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/catalog-options.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/insulation.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/motion.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/opening.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/header-polish.css" asp-append-version="true" />
+</head>
+<body class="stitch-store" data-authenticated="@(User.Identity?.IsAuthenticated == true ? "true" : "false")">
+    <partial name="_Icons" />
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <div class="announcement"><div class="shell announcement-inner"><span class="utility-message"><i aria-hidden="true"></i>Yapı ve tamirat ihtiyaçlarınız için eğitim amaçlı demo mağaza</span><nav class="utility-nav" aria-label="Üst hesap menüsü">
+        @if (User.Identity?.IsAuthenticated == true) {
+            <a asp-controller="Account" asp-action="Profile"><svg class="icon"><use href="#i-user" /></svg>Hesabım</a>
+            @if (User.IsInRole("Admin")) { <a class="utility-admin" asp-controller="Admin" asp-action="Index"><svg class="icon"><use href="#i-grid" /></svg>Yönetim<span class="utility-badge">Panel</span></a> }
+            <form asp-controller="Account" asp-action="Logout" method="post"><button type="submit"><svg class="icon"><use href="#i-logout" /></svg>Çıkış yap</button></form>
+        } else { <a asp-controller="Account" asp-action="Login"><svg class="icon"><use href="#i-user" /></svg>Giriş yap</a><a class="utility-register" asp-controller="Account" asp-action="Register">Üye ol <span aria-hidden="true">↗</span></a> }
+    </nav></div></div>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <details class="mobile-menu"><summary aria-label="Menüyü aç"><svg class="icon"><use href="#i-menu" /></svg></summary><div class="mobile-menu-panel"><strong>Mağaza menüsü</strong>@await Component.InvokeAsync("CategoryMenu")<div class="mobile-account-links"><a asp-controller="Account" asp-action="Profile">Hesabım</a><a asp-controller="Addresses" asp-action="Index">Adreslerim</a><a asp-controller="Orders" asp-action="Index">Siparişlerim</a><a asp-controller="Community" asp-action="Favorites">Favorilerim</a>
+                @if (User.Identity?.IsAuthenticated == true) { @if (User.IsInRole("Admin")) { <a asp-controller="Admin" asp-action="Index">Yönetim</a> } <form asp-controller="Account" asp-action="Logout" method="post"><button type="submit">Çıkış yap</button></form> }
+                else { <a asp-controller="Account" asp-action="Login">Giriş yap</a><a asp-controller="Account" asp-action="Register">Üye ol</a> }
+            </div></div></details>
+            <a class="brand" asp-controller="Home" asp-action="Index"><partial name="_BrandIdentity" /></a>
+            <form class="header-search" asp-controller="Products" asp-action="Index" method="get" role="search"><svg class="icon"><use href="#i-search" /></svg><label class="visually-hidden" for="header-search">Ürün ara</label><input id="header-search" name="search" maxlength="100" placeholder="Boya rulosu, silikon, LED ampul, dübel seti ara..." value="@Context.Request.Query["search"]" /><button type="submit">Ara</button></form>
+            <nav class="account-nav" aria-label="Hesap işlemleri"><a class="quick-link" asp-controller="Community" asp-action="Favorites"><svg class="icon"><use href="#i-heart" /></svg><span>Favorilerim</span></a><a class="quick-link" asp-controller="Orders" asp-action="Index"><svg class="icon"><use href="#i-box" /></svg><span>Siparişlerim</span></a>
+                <details class="account-menu"><summary aria-label="Hesap menüsünü aç"><span class="account-avatar"><svg class="icon"><use href="#i-user" /></svg></span><span>Hesabım</span><svg class="icon account-chevron"><use href="#i-chevron" /></svg></summary><div class="account-dropdown"><div class="account-dropdown-heading"><strong>@(User.Identity?.IsAuthenticated == true ? "Hesap merkezim" : "YapıMarket’e hoş geldiniz")</strong><small>@(User.Identity?.IsAuthenticated == true ? "Alışverişinizi kolayca yönetin" : "Alışverişe hesabınızla devam edin")</small></div>
+                    @if (User.Identity?.IsAuthenticated == true) { <a asp-controller="Account" asp-action="Profile">Profil bilgilerim</a><a asp-controller="Addresses" asp-action="Index">Adreslerim</a><a asp-controller="Orders" asp-action="Index">Siparişlerim</a><a asp-controller="Community" asp-action="Favorites">Favorilerim</a> @if (User.IsInRole("Admin")) { <a asp-controller="Admin" asp-action="Index">Yönetim</a> } <form asp-controller="Account" asp-action="Logout" method="post"><button type="submit">Çıkış yap</button></form> }
+                    else { <a asp-controller="Account" asp-action="Login">Giriş yap</a><a asp-controller="Account" asp-action="Register">Üye ol</a> }
+                </div></details>
+                @await Component.InvokeAsync("CartSummary")
+            </nav>
+        </div>
+        <div class="desktop-categories">@await Component.InvokeAsync("CategoryMenu")</div>
+    </header>
+    <main id="main">@RenderBody()</main>
+    <footer class="site-footer"><div class="shell footer-grid"><div class="footer-about"><a class="brand" asp-controller="Home" asp-action="Index"><partial name="_BrandIdentity" /></a><p>Ev sahipleri, kendin-yap tutkunları ve ustalar için pratik, güvenilir yapı malzemeleri mağazası.</p></div><div><h2>Mağaza</h2><a asp-controller="Insulation" asp-action="Index">Yalıtım hesaplayıcı</a><a asp-controller="Products" asp-action="Index">Tüm ürünler</a><a asp-controller="Home" asp-action="Index" asp-fragment="categories">Kategoriler</a><a asp-controller="Home" asp-action="Index" asp-fragment="new-products">Yeni ürünler</a></div><div><h2>Hesabım</h2><a asp-controller="Account" asp-action="Profile">Profil bilgilerim</a><a asp-controller="Addresses" asp-action="Index">Adreslerim</a><a asp-controller="Orders" asp-action="Index">Siparişlerim</a><a asp-controller="Community" asp-action="Favorites">Favorilerim</a></div><div><h2>Bilgi</h2><a asp-controller="Home" asp-action="Privacy">Gizlilik ilkeleri</a><a asp-controller="Cart" asp-action="Index">Sepetim</a></div></div><div class="footer-bottom"><div class="shell"><p><strong>Eğitim amaçlı demo uygulaması:</strong> Gerçek ödeme tahsilatı veya kargo gönderimi yapılmaz.</p><small>© @DateTime.UtcNow.Year YapıMarket</small></div></div></footer>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <div id="live-messages" class="live-messages" role="status" aria-live="polite"></div>
+    <script src="~/lib/signalr/signalr.min.js"></script>
+    <script src="~/js/notifications.js" asp-append-version="true"></script>
+    <script src="~/js/storefront.js" asp-append-version="true"></script>
+    <script src="~/js/motion.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

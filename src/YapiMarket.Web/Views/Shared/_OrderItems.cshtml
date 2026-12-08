@@ -1,0 +1,2 @@
+@model YapiMarket.Domain.Entities.Order
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Ürün</th><th>Miktar</th><th>Birim fiyat</th><th>Tutar</th></tr></thead><tbody>@foreach (var item in Model.Items) { <tr><td>@item.ProductName @if (item.ColorName is not null) { <p class="order-variant">Renk: @item.ColorName · Kod: @item.ColorCode</p> }</td><td>@item.Quantity.ToString("0.###") @item.Unit</td><td>@item.UnitPrice.ToString("N2") ₺</td><td>@item.Total.ToString("N2") ₺</td></tr> }</tbody></table></div>

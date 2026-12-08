@@ -1,0 +1,23 @@
+@model AddressViewModel
+<section class="shell address-page">
+    <p class="breadcrumb-line"><a asp-controller="Account" asp-action="Profile">Hesabım</a> / <a asp-action="Index">Adreslerim</a> / @ViewData["Title"]</p>
+    <div class="address-editor">
+        <div class="account-intro"><p class="eyebrow">DOĞRU ADRESE, KOLAYCA</p><h1>@ViewData["Title"]<span class="title-dot">.</span></h1><p>Alıcı bilgilerini ve açık adresi eksiksiz yazın. Bu bilgiler sipariş aşamasında teslimat adresi seçmek için kullanılacak.</p><p>Şimdilik yalnızca Türkiye içi adresler destekleniyor.</p><a class="text-link" asp-action="Index">← Adreslerime dön</a></div>
+        <div class="account-panel"><h2>Teslimat bilgileri</h2><form class="account-form" asp-action="@ViewData["FormAction"]" asp-route-id="@ViewData["AddressId"]" method="post">
+            <div asp-validation-summary="ModelOnly" class="validation-message" role="alert"></div>
+            <label asp-for="Title"></label><input asp-for="Title" maxlength="50" placeholder="Örn. Evim veya İş yerim" /><span asp-validation-for="Title"></span>
+            <label asp-for="RecipientName"></label><input asp-for="RecipientName" maxlength="100" autocomplete="shipping name" /><span asp-validation-for="RecipientName"></span>
+            <label asp-for="PhoneNumber"></label><input asp-for="PhoneNumber" type="tel" maxlength="11" inputmode="numeric" autocomplete="shipping tel" aria-describedby="phone-help" /><span asp-validation-for="PhoneNumber"></span><small id="phone-help">Başında 0 olacak şekilde boşluksuz 11 rakam girin.</small>
+            <div class="address-field-row">
+                <div><label asp-for="City"></label><select asp-for="City" asp-items="@(new Microsoft.AspNetCore.Mvc.Rendering.SelectList(Model.Provinces))" data-districts-url="@Url.Action("Districts", "Addresses")" autocomplete="shipping address-level1"><option value="">İl seçin</option></select><span asp-validation-for="City"></span></div>
+                <div><label asp-for="District"></label><select asp-for="District" asp-items="@(new Microsoft.AspNetCore.Mvc.Rendering.SelectList(Model.Districts))" disabled="@(Model.Districts.Count == 0)" autocomplete="shipping address-level2"><option value="">İlçe seçin</option></select><span asp-validation-for="District"></span><small id="district-status" role="status" aria-live="polite"></small></div>
+            </div>
+            <label asp-for="PostalCode"></label><input asp-for="PostalCode" maxlength="5" inputmode="numeric" autocomplete="shipping postal-code" /><span asp-validation-for="PostalCode"></span>
+            <label asp-for="AddressLine"></label><textarea asp-for="AddressLine" rows="4" maxlength="500" autocomplete="shipping street-address" placeholder="Mahalle, cadde/sokak, bina ve daire numarası"></textarea><span asp-validation-for="AddressLine"></span>
+            <button class="button-primary" type="submit">Adresi kaydet ↗</button>
+        </form></div>
+    </div>
+</section>
+@section Scripts {
+    <script src="~/js/address-locations.js" asp-append-version="true"></script>
+}

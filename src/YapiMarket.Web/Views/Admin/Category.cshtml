@@ -1,0 +1,3 @@
+@model YapiMarket.Application.Catalog.CategoryEditor
+@{ ViewData["Title"] = "Kategori düzenle"; }
+<section class="shell address-page"><partial name="_AdminNav" /><div class="account-panel editor-panel"><h1>Kategori bilgileri.</h1><form asp-action="Category" method="post" class="account-form"><div asp-validation-summary="All" class="validation-message"></div><input asp-for="Id" type="hidden" /><label asp-for="Name">Ad</label><input asp-for="Name" maxlength="100" /><label asp-for="Description">Açıklama</label><textarea asp-for="Description" maxlength="1000" rows="3"></textarea><label class="remember-me"><input asp-for="IsActive" /> Aktif</label><button class="button-primary" type="submit">Kaydet</button></form></div></section>

@@ -1,0 +1,3 @@
+@model IReadOnlyList<YapiMarket.Domain.Entities.Order>
+@using YapiMarket.Application.Orders
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Sipariş</th><th>Tarih</th><th>Durum</th><th>Toplam</th><th></th></tr></thead><tbody>@foreach (var order in Model) { <tr><td>@order.Id.ToString()[..8]</td><td>@order.CreatedAtUtc.AddHours(3).ToString("dd.MM.yyyy HH:mm")</td><td>@OrderRules.Label(order.Status)</td><td>@order.Total.ToString("N2") ₺</td><td><a asp-controller="Admin" asp-action="Order" asp-route-id="@order.Id">İncele</a></td></tr> }</tbody></table></div>

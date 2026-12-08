@@ -1,0 +1,19 @@
+@model ProfileViewModel
+@using YapiMarket.Application.Accounts
+@{ ViewData["Title"] = "Hesabım"; }
+<section class="shell account-layout">
+    <div class="account-intro"><p class="eyebrow">SİZE ÖZEL</p><h1>Merhaba,<br />@Model.FullName.</h1><p>Hesap bilgilerinizi düzenleyebilir ve teslimat adreslerinizi yönetebilirsiniz. Sipariş geçmişi, sipariş bölümünde eklenecek.</p><div class="profile-links"><a class="text-link" asp-controller="Products" asp-action="Index">Alışverişe göz at ↗</a><a class="text-link" asp-controller="Addresses" asp-action="Index">Adreslerim ↗</a></div>
+        @if (Model.Roles.Contains(AppRoles.Admin)) { <p class="admin-shortcut"><a class="button-primary" asp-controller="Admin" asp-action="Index">Yönetim alanına git ↗</a></p> }
+    </div>
+    <div class="account-panel"><p class="eyebrow">HESAP BİLGİLERİNİZ</p><h2>Profilim</h2>
+        @if (TempData["Success"] is string message) { <div class="success-message" role="status">@message</div> }
+        <form asp-action="Profile" method="post" class="account-form">
+            <div asp-validation-summary="ModelOnly" class="validation-message" role="alert"></div>
+            <label asp-for="FullName"></label><input asp-for="FullName" autocomplete="name" maxlength="100" /><span asp-validation-for="FullName"></span>
+            <label for="profile-email">E-posta</label><input id="profile-email" value="@Model.Email" type="email" disabled />
+            <small>Bu aşamada e-posta adresi değiştirilemiyor.</small>
+            <p class="role-label">Hesap türü: @(Model.Roles.Contains(AppRoles.Admin) ? "Yönetici" : "Müşteri")</p>
+            <button class="button-primary" type="submit">Bilgilerimi kaydet ↗</button>
+        </form>
+    </div>
+</section>

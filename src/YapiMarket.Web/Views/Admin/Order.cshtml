@@ -1,0 +1,6 @@
+@model YapiMarket.Domain.Entities.Order
+@using YapiMarket.Application.Orders
+@using YapiMarket.Domain.Entities
+@{ ViewData["Title"] = "Sipariş yönetimi"; }
+<section class="shell address-page"><partial name="_AdminNav" /><h1>Sipariş @Model.Id.ToString()[..8]</h1><p>@OrderRules.Label(Model.Status)</p><p>@Model.RecipientName · @Model.PhoneNumber</p><p class="address-lines">@Model.DeliveryAddress</p><partial name="_OrderItems" model="Model" /><p class="mt-3">Toplam: @Model.Total.ToString("N2") ₺ · İndirim: @Model.Discount.ToString("N2") ₺</p><p>@Model.FailureReason</p>
+<form class="status-form" asp-action="Status" method="post"><input type="hidden" name="id" value="@Model.Id" /><label for="status">Sonraki durum</label><select name="status" id="status">@foreach (var next in Enum.GetValues<OrderStatus>().Where(x => OrderRules.CanTransition(Model.Status, x))) { <option value="@next">@OrderRules.Label(next)</option> }</select><button class="button-primary" type="submit">Durumu güncelle</button></form></section>

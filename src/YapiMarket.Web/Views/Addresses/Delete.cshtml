@@ -1,0 +1,8 @@
+@model YapiMarket.Application.Addresses.AddressDetails
+@{ ViewData["Title"] = "Adresi sil"; }
+<section class="shell address-page">
+    <p class="breadcrumb-line"><a asp-controller="Account" asp-action="Profile">Hesabım</a> / <a asp-action="Index">Adreslerim</a> / Adresi sil</p>
+    <div class="delete-panel account-panel"><p class="eyebrow">SİLME ONAYI</p><h1>Bu adres silinsin mi?</h1><p class="muted">Adres kaydı kaldırılacak. İhtiyacınız olursa yeniden ekleyebilirsiniz.</p><h2>@Model.Title</h2><p>@Model.RecipientName</p><p class="address-lines">@Model.AddressLine</p><p>@Model.District / @Model.City · @Model.PostalCode</p><p>@Model.PhoneNumber</p>
+        <div class="address-actions"><form asp-action="Delete" asp-route-id="@Model.Id" method="post"><button class="button-primary danger-button" type="submit">Evet, adresi sil</button></form><a class="text-link" asp-action="Index">Vazgeç</a></div>
+    </div>
+</section>

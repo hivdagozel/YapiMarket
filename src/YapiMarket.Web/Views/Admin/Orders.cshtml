@@ -1,0 +1,3 @@
+@model IReadOnlyList<YapiMarket.Domain.Entities.Order>
+@{ ViewData["Title"] = "Sipariş yönetimi"; }
+<section class="shell address-page"><partial name="_AdminNav" /><h1>Siparişler.</h1><p class="muted">Yeni siparişlerde liste canlı güncellenir.</p><div data-admin-orders><partial name="_Orders" model="Model" /></div></section>

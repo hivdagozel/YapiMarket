@@ -1,0 +1,28 @@
+@model YapiMarket.Application.Catalog.CatalogPage
+@{ ViewData["Title"] = "Ev tamiratı, boya, yalıtım ve hırdavat"; }
+@{
+    var paintCategory = Model.Categories.FirstOrDefault(x => x.Name.StartsWith("Boya"))?.Id;
+    var toolsCategory = Model.Categories.FirstOrDefault(x => x.Name.StartsWith("El Aletleri"))?.Id;
+}
+<section class="storefront-opening shell" aria-label="YapıMarket ürün vitrini">
+    <div class="opening-heading"><span>EVİNİZ İÇİN İYİ FİKİRLER</span><a asp-controller="Products" asp-action="Index">Tüm ürünleri keşfet <span aria-hidden="true">↗</span></a></div>
+    <div class="opening-grid">
+        <article class="opening-paint">
+            <div class="opening-copy"><span class="opening-eyebrow">BOYA & RENK DÜNYASI</span><h1>Biraz renk.<br />Yepyeni bir ev.</h1><p>Filli Boya, DYO ve Polisan ile evinizin yeni rengini bulun.</p><a class="button-primary" asp-controller="Products" asp-action="Index" asp-route-categoryId="@paintCategory">Renkleri keşfet <span aria-hidden="true">→</span></a></div>
+            <div class="opening-materials" aria-label="Filli Boya, DYO ve Polisan boya kutuları"><div class="color-orbit" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="paint-podium" aria-hidden="true"></div><img class="showcase-can can-dyo" src="~/images/products/dyo-dinamik.png" alt="DYO Dinamik iç cephe boyası" fetchpriority="high" /><img class="showcase-can can-polisan" src="~/images/products/polisan-elegans.png" alt="Polisan Elegans iç cephe boyası" fetchpriority="high" /><img class="showcase-can can-filli" src="~/images/products/filli-momento-silan.png" alt="Filli Boya Momento Silan" fetchpriority="high" /></div>
+            <div class="opening-caption"><span class="caption-dot"></span>Markanı seç, karteladan rengini bul.</div>
+        </article>
+        <div class="opening-side">
+            <a class="opening-tools" asp-controller="Products" asp-action="Index" asp-route-categoryId="@toolsCategory"><div><span class="opening-eyebrow">EL ALETLERİ</span><h2>Her işin<br />doğru aleti.</h2><span class="opening-card-link">Aletleri incele <span aria-hidden="true">↗</span></span></div><img src="~/images/products/range/exp-alt-01.webp" alt="Lokma ve tornavida uçları içeren el aleti seti" /></a>
+            <a class="opening-insulation" asp-controller="Insulation" asp-action="Index"><div><span class="opening-eyebrow">DALMAÇYALI İLE YALITIM</span><h2>Evinize konfor,<br />hesabınıza netlik.</h2><span class="opening-card-link">m² maliyetini hesapla <span aria-hidden="true">↗</span></span></div><img src="~/images/products/insulation/dal-eps-05.webp" alt="Dalmaçyalı karbonlu EPS yalıtım levhası" /></a>
+        </div>
+    </div>
+    <div class="opening-bottom"><span><svg class="icon"><use href="#i-box" /></svg>@Model.TotalCount seçili ürün</span><span><svg class="icon"><use href="#i-paint" /></svg>Markaya özel renk kartelaları</span><span><svg class="icon"><use href="#i-check" /></svg>Metrekareye göre malzeme hesabı</span></div>
+</section>
+<div class="shell"><partial name="_CartFeedback" /></div>
+<section class="shell category-section" id="categories"><div class="section-heading"><h2>Kategoriler</h2><a class="text-link" asp-controller="Products" asp-action="Index">Tüm kataloğu gör</a></div><div class="category-grid">
+    @foreach (var category in Model.Categories) { var presentation = CatalogPresentation.Category(category.Name); <a class="category-tile" asp-controller="Products" asp-action="Index" asp-route-categoryId="@category.Id"><span class="category-icon"><svg class="icon"><use href="#i-@presentation.Icon" /></svg></span><div><strong class="category-full-name">@category.Name</strong><strong class="category-short-name">@presentation.ShortName</strong><small>@presentation.Description</small></div></a> }
+</div></section>
+<div class="shell home-insulation"><partial name="_InsulationBanner" /></div>
+<section class="shell products-section" id="new-products"><div class="section-heading"><div><h2>Yeni Ürünler</h2><p class="muted">Kataloğa yeni eklenen pratik tamirat ve bakım malzemeleri</p></div><a class="text-link" asp-controller="Products" asp-action="Index" asp-route-sort="newest">Tüm yenileri gör</a></div><div class="product-grid">@foreach (var product in Model.Products.Take(4)) { <partial name="_ProductCard" model="product" /> }</div></section>
+@if (Model.Products.Count > 4) { <section class="shell products-section featured-products"><div class="section-heading"><div><h2>Günlük Tamirat ve Yapı Ürünleri</h2><p class="muted">Ev onarımları ve usta işleri için pratik yardımcılar</p></div><a class="text-link" asp-controller="Products" asp-action="Index">Tümünü gör</a></div><div class="product-grid">@foreach (var product in Model.Products.Skip(4).Take(4)) { <partial name="_ProductCard" model="product" /> }</div></section> }

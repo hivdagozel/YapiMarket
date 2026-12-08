@@ -1,0 +1,2 @@
+<nav class="admin-nav" aria-label="Yönetim"><a asp-controller="Admin" asp-action="Index">Özet</a><a asp-controller="Admin" asp-action="Products">Ürünler</a><a asp-controller="Admin" asp-action="Categories">Kategoriler</a><a asp-controller="Admin" asp-action="Orders">Siparişler</a></nav>
+@if (TempData["AdminMessage"] is string message) { <div class="success-message" role="status">@message</div> }

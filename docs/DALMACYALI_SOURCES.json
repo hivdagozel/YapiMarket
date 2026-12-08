@@ -1,0 +1,62 @@
+[
+  {
+    "sku": "DAL-EPS-05",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/levhalar/ideal-carbon-isi-yalitim-levhasi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1709627736/dalmacyali-web/Dalmacyali_Ideal_Carbon_paket_Medium_9ee96c20ab.png"
+  },
+  {
+    "sku": "DAL-EPS-08",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/levhalar/ideal-carbon-isi-yalitim-levhasi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1709627736/dalmacyali-web/Dalmacyali_Ideal_Carbon_paket_Medium_9ee96c20ab.png"
+  },
+  {
+    "sku": "DAL-SW-05",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/levhalar/stonewool-sw035-tasyunu-isi-yalitim-levhasi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1709627797/dalmacyali-web/Dalmacyali_Stonewool_SW_035_Tasyuenue_Levha_paket_Medium_f2725f4075.png"
+  },
+  {
+    "sku": "DAL-SW-08",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/levhalar/stonewool-sw035-tasyunu-isi-yalitim-levhasi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1709627797/dalmacyali-web/Dalmacyali_Stonewool_SW_035_Tasyuenue_Levha_paket_Medium_f2725f4075.png"
+  },
+  {
+    "sku": "DAL-ADH-25",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/yapistiricilar/isi-yalitim-sistem-yapistiricisi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1709628987/dalmacyali-web/ISI_YALITIM_SISTEM_YAPISITIRICI_Medium_b38a99d3e4.png"
+  },
+  {
+    "sku": "DAL-PLASTER-25",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/sivalar/isi-yalitim-sistem-sivasi",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707294554/dalmacyali-web/Cimento_Esasli_Isi_Yalitim_Sivasi_Photoroom_png_Photoroom_6559210b5f.png"
+  },
+  {
+    "sku": "DAL-MINERAL-15",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/kaplamalar/mineral-kaplama-ince-tane-doku",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707300112/dalmacyali-web/Mineral_Kaplama_Ince_Tane_Doku_Photoroom_png_Photoroom_72e753db8c.png"
+  },
+  {
+    "sku": "DAL-MINERAL-10",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/kaplamalar/mineral-kaplama-kum-doku",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707300110/dalmacyali-web/Dalmacyali_Mineral_Kaplama_Kum_Doku_Photoroom_png_Photoroom_e90d4e8974.png"
+  },
+  {
+    "sku": "DAL-MESH-55",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/fileler/donati-filesi-s160",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707300294/dalmacyali-web/s160_file_Photoroom_png_Photoroom_30cc3a9319.png"
+  },
+  {
+    "sku": "DAL-DOWEL-EPS",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/dubeller/standart-dubel-plastik-civili",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707394501/dalmacyali-web/Plastik_Civili_Standart_Duebel_d23c95c8a1.png"
+  },
+  {
+    "sku": "DAL-DOWEL-SW",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/dubeller/tasyunu-dubeli-celik-civili",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707394501/dalmacyali-web/Celik_Civili_Tasyuenue_Duebeli_ad4d1055ec.png"
+  },
+  {
+    "sku": "DAL-CORNER-25",
+    "source": "https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/profiller/fileli-kose-profili",
+    "image": "https://res.cloudinary.com/filli-boya-kurumsal-web-sitesi/image/upload/f_png,q_90,w_900/v1707927335/dalmacyali-web/Fileli_PVC_Koese_Profili_2_5_M_30ec385e93.png"
+  }
+]

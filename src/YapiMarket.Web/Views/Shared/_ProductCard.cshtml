@@ -1,0 +1,10 @@
+@model YapiMarket.Application.Catalog.ProductSummary
+@{ var tr = System.Globalization.CultureInfo.GetCultureInfo("tr-TR"); var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}"; }
+<article class="product-card">
+    <a class="product-visual" asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id"><img src="@CatalogPresentation.Image(Model)" alt="@Model.Name" loading="lazy" /></a>
+    <div class="product-info"><div class="product-meta"><p class="product-category">@Model.CategoryName</p><span class="stock-badge @(Model.StockQuantity > 0 ? "in-stock" : "out-of-stock")">@(Model.StockQuantity > 0 ? "Stokta" : "Tükendi")</span></div><h3><a asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id">@(Model.PaintGroup is null ? Model.Name : Model.Name.Split(" — ")[0])</a></h3><p class="product-brand">@CatalogPresentation.Brand(Model.Brand)</p><div class="product-bottom"><div><strong>@Model.Price.ToString("N2", tr) ₺</strong><small>/ @Model.Unit</small></div></div>
+        @if (Model.PaintGroup is not null) { <a class="button-primary paint-select-link" asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id">Renk seç</a> }
+        else { <form asp-controller="Cart" asp-action="Add" method="post" class="card-cart-form"><input type="hidden" name="productId" value="@Model.Id" /><input type="hidden" name="quantity" value="1" /><input type="hidden" name="returnUrl" value="@returnUrl" /><button class="button-primary" type="submit" disabled="@(Model.StockQuantity < 1)"><svg class="icon"><use href="#i-cart" /></svg><span>@(Model.StockQuantity <= 0 ? "Stokta yok" : Model.StockQuantity < 1 ? "Miktar seçin" : "Sepete ekle")</span></button></form> }
+        @if (Model.StockQuantity > 0 && Model.StockQuantity < 1) { <a class="fraction-link" asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id">Kesirli miktarla satın al</a> }
+    </div>
+</article>

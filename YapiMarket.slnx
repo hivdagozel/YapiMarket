@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/YapiMarket.Application/YapiMarket.Application.csproj" />
+    <Project Path="src/YapiMarket.Domain/YapiMarket.Domain.csproj" />
+    <Project Path="src/YapiMarket.Infrastructure/YapiMarket.Infrastructure.csproj" />
+    <Project Path="src/YapiMarket.Web/YapiMarket.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/YapiMarket.Tests/YapiMarket.Tests.csproj" />
+  </Folder>
+</Solution>

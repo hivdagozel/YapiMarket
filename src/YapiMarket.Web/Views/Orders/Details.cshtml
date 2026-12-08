@@ -1,0 +1,8 @@
+@model YapiMarket.Domain.Entities.Order
+@using YapiMarket.Application.Orders
+@{ ViewData["Title"] = "Sipariş detayı"; }
+<section class="shell address-page" data-order-id="@Model.Id" data-order-status="@Model.Status"><p class="breadcrumb-line"><a asp-action="Index">Siparişlerim</a> / @Model.Id.ToString()[..8]</p><div class="section-heading"><h1>Sipariş detayı.</h1><span class="order-state">@OrderRules.Label(Model.Status)</span></div>
+@if (TempData["OrderSuccess"] is string success) { <div class="success-message">@success</div> }@if (TempData["OrderError"] is string error) { <div class="cart-error">@error</div> }
+@if (Model.Status == YapiMarket.Domain.Entities.OrderStatus.Created) { <div class="success-message">Siparişiniz işleniyor. Stok ve ödeme adımları arka planda tamamlandığında bu sayfa güncellenecek.</div> }
+@if (Model.FailureReason is not null) { <div class="cart-error">@Model.FailureReason</div> }
+<div class="cart-layout"><div><partial name="_OrderItems" model="Model" /></div><aside class="cart-totals"><h2>Teslimat</h2><p>@Model.RecipientName<br />@Model.PhoneNumber</p><p class="address-lines">@Model.DeliveryAddress</p><div><span>Ara toplam</span><strong>@Model.Subtotal.ToString("N2") ₺</strong></div><p>İndirim: @Model.Discount.ToString("N2") ₺ @Model.CouponCode</p><strong>Toplam: @Model.Total.ToString("N2") ₺</strong><p>Ödeme: @(Model.PaymentSucceeded ? (Model.Refunded ? "İade edildi (simülasyon)" : "Alındı (simülasyon)") : "Alınmadı")</p>@if (OrderRules.CanCancel(Model.Status)) { <form asp-action="Cancel" method="post"><input type="hidden" name="id" value="@Model.Id" /><button class="button-primary danger-button" type="submit">Siparişi iptal et</button></form> }</aside></div></section>

@@ -1,0 +1,1358 @@
+{
+  "products": [
+    {
+      "sku": "EXP-PNT-01",
+      "anchor": "BYA-001",
+      "name": "Boya Tavası 25 cm",
+      "type": "Yardımcı Malzeme",
+      "price": 85,
+      "stock": 60,
+      "query": "boya tavası 25 cm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-01.webp",
+      "description": "Boya Tavası 25 cm. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-02",
+      "anchor": "BYA-001",
+      "name": "Parmak Rulo Yedeği 10 cm 2'li",
+      "type": "Yardımcı Malzeme",
+      "price": 75,
+      "stock": 50,
+      "query": "parmak rulo yedeği 10 cm 2li",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-02.webp",
+      "description": "Parmak Rulo Yedeği 10 cm 2'li. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-03",
+      "anchor": "BYA-001",
+      "name": "Teleskopik Boya Rulosu Sapı 2 m",
+      "type": "Yardımcı Malzeme",
+      "price": 225,
+      "stock": 35,
+      "query": "teleskopik boya rulo sapı 2 metre",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-03.webp",
+      "description": "Teleskopik Boya Rulosu Sapı 2 m. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-04",
+      "anchor": "BYA-001",
+      "name": "Boya Koruma Örtüsü 4×5 m",
+      "type": "Yardımcı Malzeme",
+      "price": 65,
+      "stock": 80,
+      "query": "boya koruma örtüsü 4x5 metre",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-04.webp",
+      "description": "Boya Koruma Örtüsü 4×5 m. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-05",
+      "anchor": "BYA-001",
+      "name": "120 Kum Zımpara Kağıdı 5'li",
+      "type": "Yardımcı Malzeme",
+      "price": 90,
+      "stock": 60,
+      "query": "120 kum zımpara kağıdı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-05.webp",
+      "description": "120 Kum Zımpara Kağıdı 5'li. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-06",
+      "anchor": "BYA-001",
+      "name": "Metal Spatula 10 cm",
+      "type": "Yardımcı Malzeme",
+      "price": 120,
+      "stock": 50,
+      "query": "metal spatula 10 cm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-06.webp",
+      "description": "Metal Spatula 10 cm. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-07",
+      "anchor": "BYA-001",
+      "name": "Matkap İçin Boya Karıştırıcı Uç",
+      "type": "Yardımcı Malzeme",
+      "price": 170,
+      "stock": 35,
+      "query": "matkap boya karıştırıcı uç",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-07.webp",
+      "description": "Matkap İçin Boya Karıştırıcı Uç. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-PNT-08",
+      "anchor": "BYA-001",
+      "name": "DYO Sentetik Tiner 1 L",
+      "brand": "DYO",
+      "type": "Tiner",
+      "price": 195,
+      "stock": 35,
+      "query": "DYO sentetik tiner 1 litre",
+      "unit": 1,
+      "image": "/images/products/range/exp-pnt-08.webp",
+      "description": "DYO Sentetik Tiner 1 L. Boyama öncesi hazırlık, uygulama ve temizlik işlerinde kullanılır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-01",
+      "anchor": "ALT-001",
+      "name": "Stanley Cırcırlı Tornavida ve Bits Seti",
+      "brand": "Stanley",
+      "price": 1190,
+      "stock": 25,
+      "query": "Stanley cırcırlı tornavida bits seti",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-01.webp",
+      "description": "Stanley Cırcırlı Tornavida ve Bits Seti. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-02",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Yan Keski 160 mm",
+      "brand": "İzeltaş",
+      "price": 690,
+      "stock": 30,
+      "query": "İzeltaş yan keski 160 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-02.webp",
+      "description": "İzeltaş Yan Keski 160 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-03",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Düz Kargaburun 160 mm",
+      "brand": "İzeltaş",
+      "price": 720,
+      "stock": 25,
+      "query": "İzeltaş kargaburun 160 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-03.webp",
+      "description": "İzeltaş Düz Kargaburun 160 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-04",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Kurbağacık Anahtar 250 mm",
+      "brand": "İzeltaş",
+      "price": 950,
+      "stock": 20,
+      "query": "İzeltaş kurbağacık anahtar 250 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-04.webp",
+      "description": "İzeltaş Kurbağacık Anahtar 250 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-05",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Alyan Anahtar Takımı 9 Parça",
+      "brand": "İzeltaş",
+      "price": 790,
+      "stock": 30,
+      "query": "İzeltaş 9 parça alyan anahtar takımı",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-05.webp",
+      "description": "İzeltaş Alyan Anahtar Takımı 9 Parça. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-06",
+      "anchor": "ALT-001",
+      "name": "Stanley El Testeresi 450 mm",
+      "brand": "Stanley",
+      "price": 620,
+      "stock": 25,
+      "query": "Stanley el testeresi 450 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-06.webp",
+      "description": "Stanley El Testeresi 450 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-07",
+      "anchor": "ALT-001",
+      "name": "Stanley Tornavida Seti 6 Parça",
+      "brand": "Stanley",
+      "price": 590,
+      "stock": 35,
+      "query": "Stanley tornavida seti 6 parça",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-07.webp",
+      "description": "Stanley Tornavida Seti 6 Parça. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-08",
+      "anchor": "ALT-001",
+      "name": "Stanley Marangoz Gönyesi 300 mm",
+      "brand": "Stanley",
+      "price": 490,
+      "stock": 25,
+      "query": "Stanley marangoz gönye 300 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-08.webp",
+      "description": "Stanley Marangoz Gönyesi 300 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-09",
+      "anchor": "ALT-001",
+      "name": "Bosch Professional Kombine Pense 180 mm",
+      "brand": "Bosch Professional",
+      "price": 1190,
+      "stock": 25,
+      "query": "Bosch Professional kombine pense 180 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-09.webp",
+      "description": "Bosch Professional Kombine Pense 180 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ALT-10",
+      "anchor": "ALT-001",
+      "name": "Stanley Maket Bıçağı 18 mm",
+      "brand": "Stanley",
+      "price": 320,
+      "stock": 40,
+      "query": "Stanley maket bıçağı 18 mm",
+      "unit": 1,
+      "image": "/images/products/range/exp-alt-10.webp",
+      "description": "Stanley Maket Bıçağı 18 mm. Evde bakım, montaj ve tamirat işlerinde kullanılır. Aletin ölçüsü ve set içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-01",
+      "anchor": "GNL-003",
+      "name": "Nitril Kaplı İş Eldiveni Bir Çift",
+      "price": 65,
+      "stock": 100,
+      "query": "nitril kaplı iş eldiveni",
+      "brand": "Beybi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-01.webp",
+      "description": "Nitril Kaplı İş Eldiveni Bir Çift. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-02",
+      "anchor": "GNL-003",
+      "name": "Toz Maskesi 5'li Paket",
+      "price": 95,
+      "stock": 60,
+      "query": "toz maskesi 5li",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-02.webp",
+      "description": "Toz Maskesi 5'li Paket. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-03",
+      "anchor": "GNL-003",
+      "name": "Şeffaf Koruyucu İş Gözlüğü",
+      "price": 110,
+      "stock": 50,
+      "query": "şeffaf koruyucu iş gözlüğü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-03.webp",
+      "description": "Şeffaf Koruyucu İş Gözlüğü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-04",
+      "anchor": "GNL-003",
+      "name": "Ayarlanabilir İş Kulaklığı",
+      "price": 290,
+      "stock": 25,
+      "query": "gürültü önleyici iş kulaklığı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-04.webp",
+      "description": "Ayarlanabilir İş Kulaklığı. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-05",
+      "anchor": "GNL-003",
+      "name": "Pirinç Asma Kilit 40 mm",
+      "price": 185,
+      "stock": 50,
+      "query": "pirinç asma kilit 40 mm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-05.webp",
+      "description": "Pirinç Asma Kilit 40 mm. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-06",
+      "anchor": "GNL-003",
+      "name": "Çelik Kapı Menteşesi 2'li",
+      "price": 145,
+      "stock": 40,
+      "query": "çelik kapı menteşesi",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-06.webp",
+      "description": "Çelik Kapı Menteşesi 2'li. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-07",
+      "anchor": "GNL-003",
+      "name": "Saten Oda Kapı Kolu Takımı",
+      "price": 390,
+      "stock": 35,
+      "query": "saten oda kapı kolu takımı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-07.webp",
+      "description": "Saten Oda Kapı Kolu Takımı. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-08",
+      "anchor": "GNL-003",
+      "name": "Plastik Kablo Bağı 200 mm 100'lü",
+      "price": 85,
+      "stock": 70,
+      "query": "kablo bağı 200 mm 100lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-08.webp",
+      "description": "Plastik Kablo Bağı 200 mm 100'lü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-09",
+      "anchor": "GNL-003",
+      "name": "Mobilya Koruyucu Keçe Ped 24'lü",
+      "price": 55,
+      "stock": 70,
+      "query": "mobilya keçe ped 24lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-09.webp",
+      "description": "Mobilya Koruyucu Keçe Ped 24'lü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-10",
+      "anchor": "GNL-003",
+      "name": "Duvar Askı Kancası 4'lü",
+      "price": 95,
+      "stock": 50,
+      "query": "duvar askı kancası 4lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-10.webp",
+      "description": "Duvar Askı Kancası 4'lü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-11",
+      "anchor": "GNL-003",
+      "name": "Mikrofiber Temizlik Bezi 3'lü",
+      "price": 85,
+      "stock": 80,
+      "query": "mikrofiber temizlik bezi 3lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-11.webp",
+      "description": "Mikrofiber Temizlik Bezi 3'lü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-HRD-12",
+      "anchor": "GNL-003",
+      "name": "Çok Cepli İş Önlüğü",
+      "price": 260,
+      "stock": 25,
+      "query": "çok cepli iş önlüğü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-hrd-12.webp",
+      "description": "Çok Cepli İş Önlüğü. Evde günlük bakım ve düzenleme işlerine yönelik hırdavat ürünüdür. Paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-ELK-01",
+      "anchor": "ELK-001",
+      "name": "LED Ampul E27 6 W",
+      "price": 65,
+      "stock": 80,
+      "query": "LED ampul e27 6w",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-01.webp",
+      "description": "LED Ampul E27 6 W. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-02",
+      "anchor": "ELK-001",
+      "name": "LED Projektör 20 W",
+      "price": 390,
+      "stock": 30,
+      "query": "LED projektör 20w",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-02.webp",
+      "description": "LED Projektör 20 W. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-03",
+      "anchor": "ELK-001",
+      "name": "Beyaz LED Şerit 5 m",
+      "price": 220,
+      "stock": 40,
+      "query": "beyaz LED şerit 5 metre",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-03.webp",
+      "description": "Beyaz LED Şerit 5 m. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-04",
+      "anchor": "ELK-001",
+      "name": "Akım Korumalı 4'lü Priz",
+      "price": 490,
+      "stock": 35,
+      "query": "akım korumalı 4lü priz",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-04.webp",
+      "description": "Akım Korumalı 4'lü Priz. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-05",
+      "anchor": "ELK-001",
+      "name": "Anahtarlı Fişli E27 Duy",
+      "price": 110,
+      "stock": 45,
+      "query": "anahtarlı fişli E27 duy",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-05.webp",
+      "description": "Anahtarlı Fişli E27 Duy. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-06",
+      "anchor": "ELK-001",
+      "name": "USB-C Şarj Adaptörü 20 W",
+      "price": 290,
+      "stock": 40,
+      "query": "USB C şarj adaptörü 20w",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-06.webp",
+      "description": "USB-C Şarj Adaptörü 20 W. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-07",
+      "anchor": "ELK-001",
+      "name": "PVC Elektrik İzolasyon Bandı",
+      "price": 35,
+      "stock": 100,
+      "query": "PVC elektrik izolasyon bandı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-07.webp",
+      "description": "PVC Elektrik İzolasyon Bandı. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-08",
+      "anchor": "ELK-001",
+      "name": "Elektrik Kontrol Kalemi",
+      "price": 75,
+      "stock": 60,
+      "query": "elektrik kontrol kalemi tornavida",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-08.webp",
+      "description": "Elektrik Kontrol Kalemi. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-09",
+      "anchor": "ELK-001",
+      "name": "Yapışkanlı Kablo Kanalı 2 m",
+      "price": 95,
+      "stock": 50,
+      "query": "yapışkanlı kablo kanalı 2 metre",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-09.webp",
+      "description": "Yapışkanlı Kablo Kanalı 2 m. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-ELK-10",
+      "anchor": "ELK-001",
+      "name": "Dijital Priz Zamanlayıcı",
+      "price": 420,
+      "stock": 25,
+      "query": "dijital priz zamanlayıcı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-elk-10.webp",
+      "description": "Dijital Priz Zamanlayıcı. Ev ve çalışma alanlarındaki elektrik ve aydınlatma ihtiyaçlarına yöneliktir. Model ve bağlantı uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-01",
+      "anchor": "TST-001",
+      "name": "Taharet Musluğu Hortumu 50 cm",
+      "price": 145,
+      "stock": 50,
+      "query": "taharet musluğu hortumu 50 cm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-01.webp",
+      "description": "Taharet Musluğu Hortumu 50 cm. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-02",
+      "anchor": "TST-001",
+      "name": "Körüklü Lavabo Sifonu",
+      "price": 190,
+      "stock": 40,
+      "query": "körüklü lavabo sifonu",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-02.webp",
+      "description": "Körüklü Lavabo Sifonu. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-03",
+      "anchor": "TST-001",
+      "name": "Üç Fonksiyonlu El Duşu Başlığı",
+      "price": 250,
+      "stock": 35,
+      "query": "3 fonksiyonlu duş başlığı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-03.webp",
+      "description": "Üç Fonksiyonlu El Duşu Başlığı. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-04",
+      "anchor": "TST-001",
+      "name": "Ayarlanabilir Duş Başlığı Askısı",
+      "price": 110,
+      "stock": 45,
+      "query": "ayarlanabilir duş başlığı duvar askısı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-04.webp",
+      "description": "Ayarlanabilir Duş Başlığı Askısı. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-05",
+      "anchor": "TST-001",
+      "name": "PTFE Teflon Tesisat Bandı",
+      "price": 35,
+      "stock": 100,
+      "query": "PTFE teflon tesisat bandı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-05.webp",
+      "description": "PTFE Teflon Tesisat Bandı. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-06",
+      "anchor": "TST-001",
+      "name": "Batarya Fleks Bağlantı Hortumu 40 cm",
+      "price": 125,
+      "stock": 50,
+      "query": "batarya fleks hortum 40 cm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-06.webp",
+      "description": "Batarya Fleks Bağlantı Hortumu 40 cm. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-07",
+      "anchor": "TST-001",
+      "name": "Rezervuar Şamandırası",
+      "price": 290,
+      "stock": 30,
+      "query": "rezervuar şamandırası",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-07.webp",
+      "description": "Rezervuar Şamandırası. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-08",
+      "anchor": "TST-001",
+      "name": "Paslanmaz Lavabo Süzgeci",
+      "price": 65,
+      "stock": 65,
+      "query": "paslanmaz lavabo süzgeci",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-08.webp",
+      "description": "Paslanmaz Lavabo Süzgeci. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-09",
+      "anchor": "TST-001",
+      "name": "Musluk Conta Tamir Seti",
+      "price": 85,
+      "stock": 60,
+      "query": "musluk conta tamir seti",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-09.webp",
+      "description": "Musluk Conta Tamir Seti. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-TST-10",
+      "anchor": "TST-001",
+      "name": "Mafsallı Musluk Ucu Aparatı",
+      "price": 170,
+      "stock": 40,
+      "query": "mafsallı musluk ucu aparatı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-tst-10.webp",
+      "description": "Mafsallı Musluk Ucu Aparatı. Banyo, mutfak ve ev tesisatındaki bakım ve yenileme işlerinde kullanılır. Mevcut bağlantı ölçüsüyle uyumluluğunu kontrol edin."
+    },
+    {
+      "sku": "EXP-YLT-01",
+      "anchor": "YLT-001",
+      "name": "Alüminyum Folyo Isı Yalıtım Şiltesi",
+      "price": 95,
+      "stock": 100,
+      "unit": 4,
+      "query": "alüminyum folyo ısı yalıtım şiltesi",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-ylt-01.webp",
+      "description": "Alüminyum Folyo Isı Yalıtım Şiltesi. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-02",
+      "anchor": "YLT-001",
+      "name": "Cam Yünü Çatı Şiltesi",
+      "price": 140,
+      "stock": 100,
+      "unit": 4,
+      "query": "cam yünü çatı şiltesi",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-ylt-02.webp",
+      "description": "Cam Yünü Çatı Şiltesi. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-03",
+      "anchor": "YLT-001",
+      "name": "XPS Isı Yalıtım Levhası 3 cm",
+      "price": 130,
+      "stock": 100,
+      "unit": 4,
+      "query": "XPS ısı yalıtım levhası 3cm",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-ylt-03.webp",
+      "description": "XPS Isı Yalıtım Levhası 3 cm. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-04",
+      "anchor": "YLT-001",
+      "name": "Yapışkanlı Akustik Ses Yalıtım Süngeri",
+      "price": 210,
+      "stock": 60,
+      "unit": 4,
+      "query": "yapışkanlı akustik ses yalıtım süngeri",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-ylt-04.webp",
+      "description": "Yapışkanlı Akustik Ses Yalıtım Süngeri. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-05",
+      "anchor": "YLT-001",
+      "name": "Kendinden Yapışkanlı Bitümlü Tamir Bandı",
+      "price": 290,
+      "stock": 40,
+      "query": "kendinden yapışkanlı bitümlü tamir bandı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-ylt-05.webp",
+      "description": "Kendinden Yapışkanlı Bitümlü Tamir Bandı. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-06",
+      "anchor": "YLT-001",
+      "name": "EPDM Kapı Pencere Fitili 2×3 m",
+      "price": 75,
+      "stock": 60,
+      "query": "EPDM kapı pencere fitili 3 metre",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-ylt-06.webp",
+      "description": "Kendinden yapışkanlı EPDM kapı ve pencere fitili. Paket iki adet 3 metrelik şerit içerir; toplam uzunluk 6 metredir."
+    },
+    {
+      "sku": "EXP-YLT-07",
+      "anchor": "YLT-001",
+      "name": "Sürme Su Yalıtım Malzemesi 5 kg",
+      "price": 690,
+      "stock": 25,
+      "query": "sürme su yalıtım malzemesi 5 kg",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-ylt-07.webp",
+      "description": "Sürme Su Yalıtım Malzemesi 5 kg. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-YLT-08",
+      "anchor": "YLT-001",
+      "name": "Alüminyum Folyo Yalıtım Bandı",
+      "price": 145,
+      "stock": 50,
+      "query": "alüminyum folyo yalıtım bandı",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-ylt-08.webp",
+      "description": "Alüminyum Folyo Yalıtım Bandı. Evde ısı, ses veya su yalıtımına yönelik üründür. Uygulanacak yüzey ve ürünün kullanım talimatları dikkate alınmalıdır."
+    },
+    {
+      "sku": "EXP-BGL-01",
+      "anchor": "BGL-001",
+      "name": "Metal Matkap Ucu Seti 5 Parça",
+      "price": 190,
+      "stock": 50,
+      "query": "metal matkap ucu seti 5 parça",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-bgl-01.webp",
+      "description": "Metal Matkap Ucu Seti 5 Parça. Montaj ve sabitleme işlerinde kullanılan bağlantı aksesuarıdır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-BGL-02",
+      "anchor": "BGL-001",
+      "name": "Çelik Dübel ve Civata Seti",
+      "price": 150,
+      "stock": 45,
+      "query": "çelik dübel civata seti",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-bgl-02.webp",
+      "description": "Çelik Dübel ve Civata Seti. Montaj ve sabitleme işlerinde kullanılan bağlantı aksesuarıdır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-BGL-03",
+      "anchor": "BGL-001",
+      "name": "M6 Alyan Başlı Civata 20'li",
+      "price": 95,
+      "stock": 50,
+      "query": "M6 alyan başlı civata",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-bgl-03.webp",
+      "description": "M6 Alyan Başlı Civata 20'li. Montaj ve sabitleme işlerinde kullanılan bağlantı aksesuarıdır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-BGL-04",
+      "anchor": "BGL-001",
+      "name": "M8 Düz Pul 50'li",
+      "price": 65,
+      "stock": 60,
+      "query": "M8 düz pul",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-bgl-04.webp",
+      "description": "M8 Düz Pul 50'li. Montaj ve sabitleme işlerinde kullanılan bağlantı aksesuarıdır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-BGL-05",
+      "anchor": "BGL-001",
+      "name": "Plastik Kablo Kroşesi 100'lü",
+      "price": 55,
+      "stock": 70,
+      "query": "plastik kablo kroşesi 100lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-bgl-05.webp",
+      "description": "Plastik Kablo Kroşesi 100'lü. Montaj ve sabitleme işlerinde kullanılan bağlantı aksesuarıdır. Ölçü ve paket içeriği ürün adında belirtilmiştir."
+    },
+    {
+      "sku": "EXP-CMT-01",
+      "anchor": "CMT-001",
+      "name": "Alçı Sıva 25 kg",
+      "price": 190,
+      "stock": 50,
+      "unit": 2,
+      "query": "alçı sıva 25 kg torba",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-cmt-01.webp",
+      "description": "Alçı Sıva 25 kg. Duvar ve yüzey hazırlığında kullanılır. Belirtilen ambalajın tamamı bir satış birimidir."
+    },
+    {
+      "sku": "EXP-CMT-02",
+      "anchor": "CMT-001",
+      "name": "Alçı Tamir Macunu 1 kg",
+      "price": 95,
+      "stock": 60,
+      "query": "alçı tamir macunu 1 kg",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-cmt-02.webp",
+      "description": "Alçı Tamir Macunu 1 kg. Duvar ve yüzey hazırlığında kullanılır. Belirtilen ambalajın tamamı bir satış birimidir."
+    },
+    {
+      "sku": "EXP-ZMN-01",
+      "anchor": "ZMN-001",
+      "name": "Ahşap Desenli Yer Seramiği 20×120 cm",
+      "price": 590,
+      "stock": 80,
+      "unit": 4,
+      "query": "ahşap desenli yer seramiği 20x120",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-zmn-01.webp",
+      "description": "Ahşap Desenli Yer Seramiği 20×120 cm. Zemin kaplama ve seramik uygulamalarına yönelik üründür. Metrekareyle satılan ürünlerde fiyat bir metrekare içindir."
+    },
+    {
+      "sku": "EXP-ZMN-02",
+      "anchor": "ZMN-001",
+      "name": "Seramik Seviyeleme Klipsi 100'lü",
+      "price": 160,
+      "stock": 45,
+      "query": "seramik seviyeleme klipsi 100lü",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-zmn-02.webp",
+      "description": "Seramik Seviyeleme Klipsi 100'lü. Zemin kaplama ve seramik uygulamalarına yönelik üründür. Metrekareyle satılan ürünlerde fiyat bir metrekare içindir."
+    },
+    {
+      "sku": "EXP-ZMN-03",
+      "anchor": "ZMN-001",
+      "name": "Seramik Derz Artısı 3 mm 100'lü",
+      "price": 55,
+      "stock": 60,
+      "query": "seramik derz artısı 3mm",
+      "brand": "YapıMarket Seçkisi",
+      "unit": 1,
+      "image": "/images/products/range/exp-zmn-03.webp",
+      "description": "Seramik Derz Artısı 3 mm 100'lü. Zemin kaplama ve seramik uygulamalarına yönelik üründür. Metrekareyle satılan ürünlerde fiyat bir metrekare içindir."
+    },
+    {
+      "sku": "EXP-ZMN-04",
+      "anchor": "ZMN-001",
+      "name": "Laminat Parke Altı Şiltesi 2 mm",
+      "price": 45,
+      "stock": 200,
+      "unit": 4,
+      "query": "laminat parke altı şilte 2mm",
+      "brand": "YapıMarket Seçkisi",
+      "image": "/images/products/range/exp-zmn-04.webp",
+      "description": "Laminat Parke Altı Şiltesi 2 mm. Zemin kaplama ve seramik uygulamalarına yönelik üründür. Metrekareyle satılan ürünlerde fiyat bir metrekare içindir."
+    },
+    {
+      "sku": "DAL-EPS-05",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı İdeal Carbon EPS Isı Yalıtım Köpük Levhası 5 cm",
+      "brand": "Dalmaçyalı",
+      "price": 185,
+      "stock": 5000,
+      "unit": 4,
+      "image": "/images/products/insulation/dal-eps-05.webp",
+      "description": "Karbonlu EPS köpük levha; 50×100 cm boyutunda, 5 cm kalınlıkta. Satış fiyatı 1 m² içindir; bir levha 0,5 m² kaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-EPS-08",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı İdeal Carbon EPS Isı Yalıtım Köpük Levhası 8 cm",
+      "brand": "Dalmaçyalı",
+      "price": 270,
+      "stock": 5000,
+      "unit": 4,
+      "image": "/images/products/insulation/dal-eps-08.webp",
+      "description": "Karbonlu EPS köpük levha; 50×100 cm boyutunda, 8 cm kalınlıkta. Satış fiyatı 1 m² içindir; bir levha 0,5 m² kaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-SW-05",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Stonewool SW035 Taşyünü Levha 5 cm",
+      "brand": "Dalmaçyalı",
+      "price": 375,
+      "stock": 5000,
+      "unit": 4,
+      "image": "/images/products/insulation/dal-sw-05.webp",
+      "description": "Dış cephe ısı yalıtımında kullanılan taşyünü levha; 60×100 cm boyutunda, 5 cm kalınlıkta. Fiyat 1 m² içindir; bir levha 0,6 m² kaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-SW-08",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Stonewool SW035 Taşyünü Levha 8 cm",
+      "brand": "Dalmaçyalı",
+      "price": 540,
+      "stock": 5000,
+      "unit": 4,
+      "image": "/images/products/insulation/dal-sw-08.webp",
+      "description": "Dış cephe ısı yalıtımında kullanılan taşyünü levha; 60×100 cm boyutunda, 8 cm kalınlıkta. Fiyat 1 m² içindir; bir levha 0,6 m² kaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-ADH-25",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Isı Yalıtım Sistem Yapıştırıcısı 25 kg",
+      "brand": "Dalmaçyalı",
+      "price": 320,
+      "stock": 1000,
+      "unit": 2,
+      "image": "/images/products/insulation/dal-adh-25.webp",
+      "description": "EPS ve taşyünü levhaların mineral esaslı yüzeylere yapıştırılması için çimento esaslı harç. Bir torba 25 kg. Hesaplayıcıda EPS için 4,5; taşyünü için 6,5 kg/m² kullanılır. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-PLASTER-25",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Isı Yalıtım Sistem Sıvası 25 kg",
+      "brand": "Dalmaçyalı",
+      "price": 370,
+      "stock": 1000,
+      "unit": 2,
+      "image": "/images/products/insulation/dal-plaster-25.webp",
+      "description": "Yalıtım levhalarının üzerinde donatı filesiyle birlikte kullanılan çimento esaslı sıva. Bir torba 25 kg. Mineral kaplama altındaki hesapta EPS için 4,5; taşyünü için 6,5 kg/m² kullanılır. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-MINERAL-15",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Mineral Kaplama İnce Tane Doku 1,5 mm 25 kg",
+      "brand": "Dalmaçyalı",
+      "price": 490,
+      "stock": 1000,
+      "unit": 2,
+      "image": "/images/products/insulation/dal-mineral-15.webp",
+      "description": "Dış cephe için ince taneli dekoratif mineral kaplama. Bir torba 25 kg. Üretici tüketim aralığı 1,8–2,2 kg/m²; hesaplayıcı üst sınır olan 2,2 kg/m² üzerinden hesaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-MINERAL-10",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Mineral Kaplama Kum Doku 1,0 mm 25 kg",
+      "brand": "Dalmaçyalı",
+      "price": 470,
+      "stock": 1000,
+      "unit": 2,
+      "image": "/images/products/insulation/dal-mineral-10.webp",
+      "description": "Kum dokulu dekoratif mineral kaplama. Bir torba 25 kg. Üretici tüketim aralığı 1,4–1,8 kg/m²; hesaplayıcı üst sınır olan 1,8 kg/m² üzerinden hesaplar. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-MESH-55",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Donatı Filesi S160 55 m² Rulo",
+      "brand": "Dalmaçyalı",
+      "price": 1450,
+      "stock": 200,
+      "unit": 1,
+      "image": "/images/products/insulation/dal-mesh-55.webp",
+      "description": "Fileli sıva uygulaması için alkali dayanımlı cam elyaf donatı filesi. Bir rulo 50 m uzunluk × 1,1 m genişlik = 55 m². Hesaplayıcıda bindirme için ayrıca %10 pay kullanılır. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-DOWEL-EPS",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Standart Plastik Çivili Dübel 13,5 cm",
+      "brand": "Dalmaçyalı",
+      "price": 6.5,
+      "stock": 20000,
+      "unit": 1,
+      "image": "/images/products/insulation/dal-dowel-eps.webp",
+      "description": "EPS levha sabitlemesinde kullanılan plastik çivili standart dübel. 13,5 cm uzunluk; fiyat bir adet içindir. Gerekli adet ve uzunluk yüzey ve uygulama projesine göre belirlenir. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-DOWEL-SW",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Çelik Çivili Taşyünü Dübeli 15,5 cm",
+      "brand": "Dalmaçyalı",
+      "price": 12.5,
+      "stock": 20000,
+      "unit": 1,
+      "image": "/images/products/insulation/dal-dowel-sw.webp",
+      "description": "Taşyünü levha sabitlemesi için çelik çivili dübel. 15,5 cm uzunluk; fiyat bir adet içindir. Gerekli adet ve uzunluk yüzey ve uygulama projesine göre belirlenir. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    },
+    {
+      "sku": "DAL-CORNER-25",
+      "anchor": "YLT-001",
+      "name": "Dalmaçyalı Fileli PVC Köşe Profili 2,5 m",
+      "brand": "Dalmaçyalı",
+      "price": 95,
+      "stock": 2000,
+      "unit": 1,
+      "image": "/images/products/insulation/dal-corner-25.webp",
+      "description": "Bina köşeleri, kapı ve pencere kenarları için fileli PVC köşe profili. Bir adet 2,5 metre. Hesaplayıcıda girilen toplam köşe uzunluğuna göre adet hesaplanır. Filli Boya Dalmaçyalı ürün serisi. Örnek mağaza fiyatıdır."
+    }
+  ],
+  "paints": [
+    {
+      "key": "RNG-FILLI-PRIMER",
+      "name": "Filli Boya Momento Dönüşüm Astarı 2,5 L",
+      "brand": "Filli Boya",
+      "type": "İç / Dış Cephe Astarı",
+      "description": "Filli Boya Momento Dönüşüm Astarı 2,5 L. Boya öncesi yüzey hazırlığı ve eski boyadan yeni boyaya geçiş için astar. Renk kartelası bulunmaz; standart astar olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 650,
+      "stock": 30,
+      "image": "/images/products/range/filli-primer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-FILLI-SYNPRIMER",
+      "name": "Filli Boya SentoMaXX Sentetik Astar 0,75 L",
+      "brand": "Filli Boya",
+      "type": "Sentetik Astar",
+      "description": "Filli Boya SentoMaXX Sentetik Astar 0,75 L. Ahşap ve metal yüzeylerde sentetik son kat boya öncesinde kullanılan astar. Standart astar olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 310,
+      "stock": 30,
+      "image": "/images/products/range/filli-synprimer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-FILLI-ANTIPAS",
+      "name": "Filli Boya SentoMaXX Antipas 0,75 L",
+      "brand": "Filli Boya",
+      "type": "Antipas",
+      "description": "Filli Boya SentoMaXX Antipas 0,75 L. Metal yüzeylerde sentetik boyadan önce kullanılan pas önleyici astar. Standart antipas olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 350,
+      "stock": 30,
+      "image": "/images/products/range/filli-antipas.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-FILLI-CEILING",
+      "name": "Filli Boya Betakril Tavan Boyası 3,5 kg",
+      "brand": "Filli Boya",
+      "type": "Tavan Boyası",
+      "description": "Filli Boya Betakril Tavan Boyası 3,5 kg. İç mekân tavan yüzeyleri için beyaz tavan boyası. Tek renk beyaz olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 390,
+      "stock": 30,
+      "image": "/images/products/range/filli-ceiling.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-FILLI-EXTERIOR",
+      "name": "Filli Boya Aqusto Silan Dış Cephe Boyası 7,5 L",
+      "brand": "Filli Boya",
+      "type": "Dış Cephe Boyası",
+      "description": "Filli Boya Aqusto Silan Dış Cephe Boyası 7,5 L. Dış duvar yüzeyleri için dekoratif dış cephe boyası. Bu ürünün seçenekleri markanın dış cephe renk kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 1750,
+      "stock": 30,
+      "image": "/images/products/range/filli-exterior.webp",
+      "colors": [
+        {
+          "name": "27S",
+          "code": "27S",
+          "hex": "#808738"
+        },
+        {
+          "name": "19B",
+          "code": "19B",
+          "hex": "#815b5f"
+        },
+        {
+          "name": "31S",
+          "code": "31S",
+          "hex": "#6b8a99"
+        },
+        {
+          "name": "5S",
+          "code": "5S",
+          "hex": "#9e6f12"
+        },
+        {
+          "name": "32S",
+          "code": "32S",
+          "hex": "#3a2913"
+        },
+        {
+          "name": "39S5",
+          "code": "39S5",
+          "hex": "#f3f0e7"
+        }
+      ]
+    },
+    {
+      "key": "RNG-FILLI-OIL",
+      "name": "Filli Boya Yağlı Boya Parlak 15 L",
+      "brand": "Filli Boya",
+      "type": "Yağlı / Sentetik Boya",
+      "description": "Filli Boya Yağlı Boya Parlak 15 L. Ahşap ve metal yüzeylerde kullanılan parlak, solvent bazlı sentetik son kat boya. Seçenekler sentetik boya kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 4200,
+      "stock": 30,
+      "image": "/images/products/range/filli-oil.webp",
+      "colors": [
+        {
+          "name": "Bej",
+          "code": "1129",
+          "hex": "#f7edd7"
+        },
+        {
+          "name": "Bulut Gri",
+          "code": "7007",
+          "hex": "#e5dbaa"
+        },
+        {
+          "name": "Siyah",
+          "code": "7001",
+          "hex": "#141110"
+        },
+        {
+          "name": "Bayrak Kırmızı",
+          "code": "3008",
+          "hex": "#d82b2d"
+        },
+        {
+          "name": "Tropik Mavi",
+          "code": "5006",
+          "hex": "#63c2d8"
+        },
+        {
+          "name": "Çimen",
+          "code": "6018",
+          "hex": "#24532d"
+        }
+      ]
+    },
+    {
+      "key": "RNG-DYO-PRIMER",
+      "name": "DYO Geçiş Astarı 2,5 L",
+      "brand": "DYO",
+      "type": "İç / Dış Cephe Astarı",
+      "description": "DYO Geçiş Astarı 2,5 L. Boya öncesi yüzey hazırlığı ve eski boyadan yeni boyaya geçiş için astar. Renk kartelası bulunmaz; standart astar olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 580,
+      "stock": 30,
+      "image": "/images/products/range/dyo-primer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-DYO-SYNPRIMER",
+      "name": "DYO Kivastar Sentetik Astar 0,75 L",
+      "brand": "DYO",
+      "type": "Sentetik Astar",
+      "description": "DYO Kivastar Sentetik Astar 0,75 L. Ahşap ve metal yüzeylerde sentetik son kat boya öncesinde kullanılan astar. Standart astar olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 270,
+      "stock": 30,
+      "image": "/images/products/range/dyo-synprimer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-DYO-ANTIPAS",
+      "name": "DYO Antipas 0,75 L",
+      "brand": "DYO",
+      "type": "Antipas",
+      "description": "DYO Antipas 0,75 L. Metal yüzeylerde sentetik boyadan önce kullanılan pas önleyici astar. Standart antipas olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 290,
+      "stock": 30,
+      "image": "/images/products/range/dyo-antipas.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-DYO-CEILING",
+      "name": "DYO Tavan Boyası 3,5 kg",
+      "brand": "DYO",
+      "type": "Tavan Boyası",
+      "description": "DYO Tavan Boyası 3,5 kg. İç mekân tavan yüzeyleri için beyaz tavan boyası. Tek renk beyaz olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 340,
+      "stock": 30,
+      "image": "/images/products/range/dyo-ceiling.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-DYO-EXTERIOR",
+      "name": "DYO Akromax Dış Cephe Boyası 7,5 L",
+      "brand": "DYO",
+      "type": "Dış Cephe Boyası",
+      "description": "DYO Akromax Dış Cephe Boyası 7,5 L. Dış duvar yüzeyleri için dekoratif dış cephe boyası. Bu ürünün seçenekleri markanın dış cephe renk kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 1590,
+      "stock": 30,
+      "image": "/images/products/range/dyo-exterior.webp",
+      "colors": [
+        {
+          "name": "BAROK KIRMIZI",
+          "code": "4853",
+          "hex": "#6f1618"
+        },
+        {
+          "name": "YENİ GÖREME",
+          "code": "8554",
+          "hex": "#864128"
+        },
+        {
+          "name": "PASTEL AŞI",
+          "code": "4228",
+          "hex": "#A95F57"
+        },
+        {
+          "name": "PARİS PEMBESİ",
+          "code": "4447",
+          "hex": "#E89F93"
+        },
+        {
+          "name": "GÜZ PEMBESİ",
+          "code": "4165",
+          "hex": "#FFE5DE"
+        },
+        {
+          "name": "ACIK SOMON",
+          "code": "4060",
+          "hex": "#FFDBC2"
+        }
+      ]
+    },
+    {
+      "key": "RNG-DYO-OIL",
+      "name": "DYO Dyolux Sentetik Parlak Boya 0,75 L",
+      "brand": "DYO",
+      "type": "Yağlı / Sentetik Boya",
+      "description": "DYO Dyolux Sentetik Parlak Boya 0,75 L. Ahşap ve metal yüzeylerde kullanılan parlak, solvent bazlı sentetik son kat boya. Seçenekler sentetik boya kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 340,
+      "stock": 30,
+      "image": "/images/products/range/dyo-oil.webp",
+      "colors": [
+        {
+          "name": "Kırık Beyaz",
+          "code": "1141",
+          "hex": "#ede9da"
+        },
+        {
+          "name": "Bulut Gri",
+          "code": "7844",
+          "hex": "#c5c6c8"
+        },
+        {
+          "name": "Sonbahar Havası",
+          "code": "2292",
+          "hex": "#f8e39d"
+        },
+        {
+          "name": "Kristal Mavi",
+          "code": "6366",
+          "hex": "#47b5d4"
+        },
+        {
+          "name": "Bayrak Kırmızı",
+          "code": "0013",
+          "hex": "#d20101"
+        },
+        {
+          "name": "Oksit Sarı",
+          "code": "0007",
+          "hex": "#e6bb4f"
+        }
+      ]
+    },
+    {
+      "key": "RNG-POLISAN-PRIMER",
+      "name": "Polisan Transfer Astarı 2,5 L",
+      "brand": "Polisan",
+      "type": "İç / Dış Cephe Astarı",
+      "description": "Polisan Transfer Astarı 2,5 L. Boya öncesi yüzey hazırlığı ve eski boyadan yeni boyaya geçiş için astar. Renk kartelası bulunmaz; standart astar olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 580,
+      "stock": 30,
+      "image": "/images/products/range/polisan-primer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-POLISAN-SYNPRIMER",
+      "name": "Polisan Primera Sentetik Astar 0,75 L",
+      "brand": "Polisan",
+      "type": "Sentetik Astar",
+      "description": "Polisan Primera Sentetik Astar 0,75 L. Ahşap ve metal yüzeylerde sentetik son kat boya öncesinde kullanılan astar. Standart astar olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 270,
+      "stock": 30,
+      "image": "/images/products/range/polisan-synprimer.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-POLISAN-ANTIPAS",
+      "name": "Polisan Primera Antipas 0,75 L",
+      "brand": "Polisan",
+      "type": "Antipas",
+      "description": "Polisan Primera Antipas 0,75 L. Metal yüzeylerde sentetik boyadan önce kullanılan pas önleyici astar. Standart antipas olarak sunulur; renk seçimi yoktur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 290,
+      "stock": 30,
+      "image": "/images/products/range/polisan-antipas.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-POLISAN-CEILING",
+      "name": "Polisan Elegans Extra Tavan Boyası 3,5 kg",
+      "brand": "Polisan",
+      "type": "Tavan Boyası",
+      "description": "Polisan Elegans Extra Tavan Boyası 3,5 kg. İç mekân tavan yüzeyleri için beyaz tavan boyası. Tek renk beyaz olarak sunulur. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 340,
+      "stock": 30,
+      "image": "/images/products/range/polisan-ceiling.webp",
+      "colors": []
+    },
+    {
+      "key": "RNG-POLISAN-EXTERIOR",
+      "name": "Polisan Exelans Extra Düz Dış Cephe Boyası 7,5 L",
+      "brand": "Polisan",
+      "type": "Dış Cephe Boyası",
+      "description": "Polisan Exelans Extra Düz Dış Cephe Boyası 7,5 L. Dış duvar yüzeyleri için dekoratif dış cephe boyası. Bu ürünün seçenekleri markanın dış cephe renk kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 1590,
+      "stock": 30,
+      "image": "/images/products/range/polisan-exterior.webp",
+      "colors": [
+        {
+          "name": "Kuru Çiçek",
+          "code": "4961 / CD - 8250",
+          "hex": "#f1eee0"
+        },
+        {
+          "name": "Köpük Beyazı",
+          "code": "4840 / CD - 8110",
+          "hex": "#e3d8c0"
+        },
+        {
+          "name": "Çöl Kumu",
+          "code": "4842 / CD - 8112",
+          "hex": "#dbbf95"
+        },
+        {
+          "name": "Başak Tarlası",
+          "code": "4843 / CD - 8113",
+          "hex": "#c9ab85"
+        },
+        {
+          "name": "Safran",
+          "code": "4849 / CD - 8119",
+          "hex": "#c29064"
+        },
+        {
+          "name": "Kar Beyazı",
+          "code": "5032 / CD - 8095",
+          "hex": "#dfcfc0"
+        }
+      ]
+    },
+    {
+      "key": "RNG-POLISAN-OIL",
+      "name": "Polisan Primera Parlak Sentetik Boya 0,75 L",
+      "brand": "Polisan",
+      "type": "Yağlı / Sentetik Boya",
+      "description": "Polisan Primera Parlak Sentetik Boya 0,75 L. Ahşap ve metal yüzeylerde kullanılan parlak, solvent bazlı sentetik son kat boya. Seçenekler sentetik boya kartelasından seçilmiştir. Fiyat, ürün adında belirtilen ambalajın tamamı içindir.",
+      "price": 340,
+      "stock": 30,
+      "image": "/images/products/range/polisan-oil.webp",
+      "colors": [
+        {
+          "name": "Sahra Beji",
+          "code": "060",
+          "hex": "#ebddc6"
+        },
+        {
+          "name": "İstanbul Beji",
+          "code": "066",
+          "hex": "#e5cdb2"
+        },
+        {
+          "name": "Duman",
+          "code": "070",
+          "hex": "#7b7a79"
+        },
+        {
+          "name": "Karayel",
+          "code": "071",
+          "hex": "#8e9391"
+        },
+        {
+          "name": "Alüminyum",
+          "code": "096",
+          "hex": "#d1d4d5"
+        },
+        {
+          "name": "Oksit Sarı",
+          "code": "111",
+          "hex": "#b87a4a"
+        }
+      ]
+    }
+  ]
+}

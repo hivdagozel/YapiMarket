@@ -1,0 +1,21 @@
+@model IReadOnlyList<YapiMarket.Application.Addresses.AddressDetails>
+@{ ViewData["Title"] = "Adreslerim"; }
+<section class="shell address-page">
+    <p class="breadcrumb-line"><a asp-controller="Account" asp-action="Profile">Hesabım</a> / Adreslerim</p>
+    <div class="section-heading"><div><p class="eyebrow">SİZE ULAŞMANIN YOLU</p><h1>Adreslerim<span class="title-dot">.</span></h1></div><a class="button-primary" asp-action="Create">Yeni adres ekle +</a></div>
+    @if (TempData["AddressSuccess"] is string message) { <div class="success-message" role="status">@message</div> }
+    @if (Model.Count == 0)
+    {
+        <div class="empty-state"><h2>Henüz kayıtlı adresiniz yok.</h2><p>Siparişlerinizde kullanmak üzere bir teslimat adresi ekleyebilirsiniz.</p><a class="text-link" asp-action="Create">İlk adresimi ekle ↗</a></div>
+    }
+    else
+    {
+        <p class="muted">@Model.Count kayıtlı adres · Türkiye içi teslimat adresleri</p>
+        <div class="address-grid">
+            @foreach (var address in Model)
+            {
+                <article class="address-card"><p class="eyebrow">TESLİMAT ADRESİ</p><h2>@address.Title</h2><strong>@address.RecipientName</strong><p class="address-lines">@address.AddressLine</p><p>@address.District / @address.City · @address.PostalCode</p><p>@address.PhoneNumber</p><div class="address-actions"><a asp-action="Edit" asp-route-id="@address.Id">Düzenle ↗</a><a class="delete-link" asp-action="Delete" asp-route-id="@address.Id">Sil</a></div></article>
+            }
+        </div>
+    }
+</section>

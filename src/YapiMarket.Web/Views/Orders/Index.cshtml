@@ -1,0 +1,7 @@
+@model IReadOnlyList<YapiMarket.Domain.Entities.Order>
+@using YapiMarket.Application.Orders
+@{ ViewData["Title"] = "Siparişlerim"; }
+<section class="shell address-page"><p class="breadcrumb-line"><a asp-controller="Account" asp-action="Profile">Hesabım</a> / Siparişlerim</p><div class="section-heading"><h1>Siparişlerim.</h1></div>
+@if (Model.Count == 0) { <div class="empty-state"><h2>Henüz siparişiniz yok.</h2><a class="button-primary" asp-controller="Products" asp-action="Index">Ürünleri keşfet</a></div> }
+else { <div class="table-wrap"><table class="data-table"><thead><tr><th>Sipariş</th><th>Tarih</th><th>Durum</th><th>Toplam</th><th></th></tr></thead><tbody>@foreach (var order in Model) { <tr><td>@order.Id.ToString()[..8]</td><td>@order.CreatedAtUtc.AddHours(3).ToString("dd.MM.yyyy HH:mm")</td><td>@OrderRules.Label(order.Status)</td><td>@order.Total.ToString("N2") ₺</td><td><a asp-action="Details" asp-route-id="@order.Id">İncele ↗</a></td></tr> }</tbody></table></div> }
+</section>

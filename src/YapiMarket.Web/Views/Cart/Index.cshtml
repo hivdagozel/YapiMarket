@@ -1,0 +1,26 @@
+@model YapiMarket.Application.Cart.CartSnapshot
+@using System.Globalization
+@{ ViewData["Title"] = "Sepetim"; var tr = CultureInfo.GetCultureInfo("tr-TR"); }
+<section class="shell cart-page">
+    <p class="breadcrumb-line"><a asp-controller="Home" asp-action="Index">Ana sayfa</a> / Sepetim</p>
+    <div class="section-heading"><div><p class="eyebrow">PROJENİZ İÇİN BİR ARAYA GETİRDİKLERİNİZ</p><h1>Sepetim<span class="title-dot">.</span></h1></div><a class="text-link" asp-controller="Products" asp-action="Index">Ürünlere dön ↗</a></div>
+    @if (TempData["CartSuccess"] is string success) { <div class="success-message" role="status">@success</div> }
+    @if (TempData["CartError"] is string error) { <div class="cart-error" role="alert">@error</div> }
+    @if (Model.Items.Count == 0)
+    {
+        <div class="empty-state"><h2>Sepetiniz henüz boş.</h2><p>İhtiyacınız olan ürünleri keşfederek başlayın.</p><a class="button-primary" asp-controller="Products" asp-action="Index">Kataloğu keşfet ↗</a></div>
+    }
+    else
+    {
+        <div class="cart-layout"><div class="cart-items">
+            @foreach (var item in Model.Items)
+            {
+                <article class="cart-item"><div><p class="eyebrow">@item.Unit İLE SATILIR</p><h2><a asp-controller="Products" asp-action="Details" asp-route-id="@item.ProductId">@item.Name</a></h2>@if (item.ColorName is not null) { <p class="cart-variant">Renk: @item.ColorName · Kod: @item.ColorCode</p> }<p class="muted">Birim fiyat: @item.UnitPrice.ToString("N2", tr) ₺ / @item.Unit</p>
+                    @if (!item.Available) { <p class="cart-error">Bu ürün şu anda satışa uygun değil. Sepetten kaldırabilirsiniz.</p> }
+                    else if (item.ExceedsStock) { <p class="cart-error">Stok değişti. Miktarı @item.StockQuantity.ToString("0.###", tr) @item.Unit veya altına indirin.</p> }
+                    <form class="quantity-form" asp-action="Update" method="post"><input type="hidden" name="productId" value="@item.ProductId" /><label for="quantity-@item.ProductId">Miktar (@item.Unit)</label><div><input id="quantity-@item.ProductId" name="quantity" type="number" value="@item.Quantity.ToString("0.###", CultureInfo.InvariantCulture)" min="@(item.WholeUnits ? "1" : "0.001")" max="@item.StockQuantity.ToString(CultureInfo.InvariantCulture)" step="@(item.WholeUnits ? "1" : "0.001")" required disabled="@(!item.Available)" /><button type="submit" disabled="@(!item.Available)">Güncelle</button></div></form>
+                </div><div class="cart-item-end"><strong>@item.Total.ToString("N2", tr) ₺</strong><form asp-action="Remove" method="post"><input type="hidden" name="productId" value="@item.ProductId" /><button class="remove-item" type="submit" aria-label="@item.Name ürününü sepetten kaldır">Kaldır</button></form></div></article>
+            }
+        </div><aside class="cart-totals"><p class="eyebrow">SEPET ÖZETİ</p><h2>@Model.Items.Count ürün çeşidi</h2><div><span>Ara toplam</span><strong>@Model.Total.ToString("N2", tr) ₺</strong></div><form asp-action="ApplyCoupon" method="post" class="account-form"><label for="coupon-code">Kupon kodu</label><input id="coupon-code" name="code" maxlength="30" value="@Model.CouponCode" placeholder="EV10" /><button type="submit" class="button-primary">Uygula / boş bırakıp kaldır</button></form><p>İndirim: @Model.Discount.ToString("N2", tr) ₺</p><strong>Ödenecek: @Model.Payable.ToString("N2", tr) ₺</strong><p>Fiyatlar günceldir. Stok, fiyat ve kupon limiti siparişte tekrar kontrol edilir.</p><a class="button-primary" asp-controller="Orders" asp-action="Checkout">Siparişe devam et ↗</a><small>Sepetiniz, sepet işlemi yapılmadığında 7 gün sonra silinir.</small></aside></div>
+    }
+</section>

@@ -1,0 +1,16 @@
+@model RegisterViewModel
+@{ ViewData["Title"] = "Hesap oluştur"; }
+<section class="shell account-layout">
+    <div class="account-intro"><p class="eyebrow">GÜNLÜK İŞLERİNİZE SAĞLAM BİR BAŞLANGIÇ</p><h1>Birlikte<br />daha kolay.</h1><p>Evinizdeki küçük tamiratlar ve yeni projeleriniz için YapıMarket hesabınızı oluşturun.</p><a class="text-link" asp-controller="Products" asp-action="Index">Önce ürünleri keşfet ↗</a></div>
+    <div class="account-panel"><p class="eyebrow">YAPIMARKET'E KATILIN</p><h2>Hesap oluştur</h2><p class="muted">Zaten hesabınız var mı? <a asp-action="Login">Giriş yapın.</a></p>
+        <form asp-action="Register" method="post" class="account-form">
+            <div asp-validation-summary="ModelOnly" class="validation-message" role="alert"></div>
+            <label asp-for="FullName"></label><input asp-for="FullName" autocomplete="name" maxlength="100" /><span asp-validation-for="FullName"></span>
+            <label asp-for="Email"></label><input asp-for="Email" type="email" autocomplete="email" maxlength="256" /><span asp-validation-for="Email"></span>
+            <label asp-for="Password"></label><input asp-for="Password" autocomplete="new-password" maxlength="128" aria-describedby="password-help" /><span asp-validation-for="Password"></span>
+            <small id="password-help">En az 8 karakter, bir büyük harf, bir küçük harf ve bir rakam.</small>
+            <label asp-for="ConfirmPassword"></label><input asp-for="ConfirmPassword" autocomplete="new-password" maxlength="128" /><span asp-validation-for="ConfirmPassword"></span>
+            <button class="button-primary" type="submit">Hesabımı oluştur ↗</button>
+        </form>
+    </div>
+</section>

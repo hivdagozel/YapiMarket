@@ -1,0 +1,44 @@
+@model InsulationPage
+@using YapiMarket.Application.Insulation
+@using System.Globalization
+@{
+    ViewData["Title"] = "Dalmaçyalı Yalıtım Hesaplayıcı";
+    var tr = CultureInfo.GetCultureInfo("tr-TR");
+    string Number(decimal amount) => amount.ToString("0.###", tr);
+    string Money(decimal amount) => amount.ToString("N2", tr) + " ₺";
+    var returnUrl = $"{Context.Request.Path}{Context.Request.QueryString}";
+}
+<div class="shell insulation-page">
+    <p class="breadcrumb-line"><a asp-controller="Home" asp-action="Index">Ana Sayfa</a><span>›</span><a asp-controller="Products" asp-action="Index" asp-route-brand="Dalmaçyalı">Dalmaçyalı</a><span>›</span>Yalıtım Hesaplayıcı</p>
+    <partial name="_CartFeedback" />
+    <section class="insulation-intro">
+        <div><span class="hero-pill">Filli Boya · Dalmaçyalı</span><h1>Evinizin yalıtımını<br />metrekareyle planlayın.</h1><p>Alanı ve levhayı seçin. Köpük levhadan mineral sıvaya kadar ihtiyaçları, ayrı ürün fiyatlarını ve m² maliyetini birlikte görün.</p><a class="text-link" asp-controller="Products" asp-action="Index" asp-route-brand="Dalmaçyalı">Dalmaçyalı ürünlerini incele →</a></div>
+        <div class="insulation-illustration"><svg viewBox="0 0 420 260" role="img" aria-labelledby="layers-title"><title id="layers-title">Yalıtım levhası, fileli sıva ve mineral kaplamadan oluşan mantolama katmanları</title><ellipse cx="210" cy="234" rx="135" ry="12" fill="#1b4332" opacity=".08" /><g class="insulation-layer layer-1"><path d="M70 168 260 115 354 153 164 213Z" fill="#bac4bd" /><path d="M70 168 164 206 354 153 354 170 164 225 70 187Z" fill="#9aa99e" /></g><g class="insulation-layer layer-2"><path d="M70 140 260 87 354 125 164 181Z" fill="#51655a" /><path d="M70 140 164 178 354 125 354 142 164 197 70 159Z" fill="#304c3d" /><path d="m120 126 94 38m-38-55 94 38m-38-55 94 38" stroke="#a4baac" stroke-width="2" /></g><g class="insulation-layer layer-3"><path d="M70 105 260 52 354 90 164 146Z" fill="#ede7d9" /><path d="M70 105 164 143 354 90 354 99 164 154 70 115Z" fill="#cfc4b0" /><path d="m100 97 94 38m-70-45 94 38m-70-45 94 38m-70-45 94 38m-70-45 94 38m-70-45 94 38m-152 7 190-53m-167 63 190-53m-166 63 190-53" fill="none" stroke="#c36a3c" stroke-width="1.6" /></g><g class="insulation-layer layer-4"><path d="M70 68 260 15 354 53 164 109Z" fill="#f4f0e6" /><path d="M70 68 164 106 354 53 354 63 164 118 70 79Z" fill="#d9d0bd" /><path d="m113 59 100 28m24-48 70 22" stroke="#fff" stroke-width="3" opacity=".6" /></g></svg><span>Levha · Fileli sıva · Mineral kaplama</span></div>
+    </section>
+    <div class="insulation-layout">
+        <section class="insulation-controls information-panel"><h2>Uygulama bilgileri</h2><form asp-action="Index" method="get" class="account-form" id="insulation-form">
+            <div asp-validation-summary="All" class="validation-message" role="alert"></div>
+            <label asp-for="Input.Area">Net cephe alanı (m²)</label><input asp-for="Input.Area" type="number" min="0.1" max="10000" step="0.01" required aria-describedby="area-help" /><small id="area-help">Pencere ve kapı boşluklarını çıkardıktan sonraki alan.</small>
+            <label asp-for="Input.BoardSku">Yalıtım levhası</label><select asp-for="Input.BoardSku">@foreach (var choice in InsulationEstimator.Boards) { var product = Model.Products.FirstOrDefault(x => x.Sku == choice.Sku); <option value="@choice.Sku">@choice.Label — @(product is null ? "Satışa kapalı" : Money(product.Price) + "/m²")</option> }</select>
+            <label asp-for="Input.FinishSku">Mineral kaplama dokusu</label><select asp-for="Input.FinishSku">@foreach (var choice in InsulationEstimator.Finishes) { <option value="@choice.Sku">@choice.Label</option> }</select>
+            <div class="insulation-input-pair"><div><label asp-for="Input.WastePercent">Fire payı (%)</label><input asp-for="Input.WastePercent" type="number" min="0" max="20" step="0.5" required /></div><div><label asp-for="Input.DowelsPerSquareMeter">Dübel (adet/m²)</label><input asp-for="Input.DowelsPerSquareMeter" type="number" min="6" max="12" step="1" required /></div></div>
+            <label asp-for="Input.CornerLength">Toplam köşe uzunluğu (metre)</label><input asp-for="Input.CornerLength" type="number" min="0" max="10000" step="0.1" aria-describedby="corner-help" /><small id="corner-help">İsteğe bağlı. 0 bırakırsanız köşe profili hesaba katılmaz.</small>
+            <button class="button-green" type="submit">Malzemeleri ve maliyeti hesapla <span aria-hidden="true">→</span></button>
+        </form></section>
+        <section class="insulation-results" aria-label="Malzeme ve maliyet sonucu">
+        @if (Model.Estimate is { } estimate)
+        {
+            <div class="insulation-totals"><div><span>Toplam malzeme tutarı</span><strong data-cost-total="@estimate.Total.ToString(CultureInfo.InvariantCulture)">@Money(estimate.Total)</strong><small>@Number(estimate.Area) m² net cephe için</small></div><div><span>Metrekare maliyeti</span><strong>@Money(estimate.CostPerSquareMeter)<small>/m²</small></strong><small>Tam ambalaj alımları dahil</small></div></div>
+            <div class="insulation-result-heading"><div><h2>Malzeme listeniz</h2><p>@Number(estimate.Area) m² + %@Number(Model.Input.WastePercent) fire = <strong>@Number(estimate.MaterialArea) m²</strong> hesap alanı</p></div><span>@estimate.Lines.Count kalem</span></div>
+            <div class="insulation-lines">
+            @foreach (var line in estimate.Lines)
+            {
+                <article class="insulation-line" data-sku="@line.Product.Sku"><a class="insulation-line-photo" asp-controller="Products" asp-action="Details" asp-route-id="@line.Product.Id"><img src="@line.Product.Image" alt="@line.Product.Name" loading="lazy" /></a><div class="insulation-line-info"><span>@line.Role</span><h3><a asp-controller="Products" asp-action="Details" asp-route-id="@line.Product.Id">@line.Product.Name</a></h3><p>İhtiyaç: @Number(line.RequiredAmount) @line.RequiredUnit</p><small>@line.ConsumptionNote</small><p class="insulation-purchase"><strong>@Number(line.PurchaseQuantity) @line.SalesUnit</strong> × @Money(line.Product.Price)</p><span class="@(line.InStock ? "insulation-stock-ok" : "insulation-stock-low")">@(line.InStock ? "İhtiyacınız kadar stok mevcut" : $"Mevcut stok: {Number(line.Product.StockQuantity)} — hesaplanan miktara yetmiyor")</span></div><div class="insulation-line-price"><strong>@Money(line.Subtotal)</strong><small>@Money(line.CostPerSquareMeter)/m²</small><form asp-controller="Cart" asp-action="Add" method="post"><input type="hidden" name="productId" value="@line.Product.Id" /><input type="hidden" name="quantity" value="@line.PurchaseQuantity.ToString(CultureInfo.InvariantCulture)" /><input type="hidden" name="returnUrl" value="@returnUrl" /><button class="button-secondary" type="submit" disabled="@(!line.InStock)">@(line.InStock ? "Bu miktarı ekle" : "Stok yetersiz")</button></form></div></article>
+            }
+            </div>
+            <div class="insulation-notes"><h3>Hesap nasıl yapıldı?</h3><p>Her malzemenin ihtiyacına fire eklendi. Torba ve rulolar tam ambalaja, levhalar tam levha alanına yuvarlandı. Filede bindirme için ayrıca %10 pay kullanıldı. m² maliyeti, satın alınacak toplam malzeme tutarının net cephe alanına bölünmesidir.</p><p>Örnek mağaza fiyatlarıdır. İşçilik, kargo, kaplama astarı ve son kat boya dahil değildir. Dübel sayısı/boyu, levha kalınlığı ve gerçek tüketim uygulama projesine göre değişir. Hesap yaklaşık malzeme planıdır.</p><details><summary>Tüketim bilgilerinin kaynağı</summary><p>Dalmaçyalı üretici bilgileri: <a href="https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/yapistiricilar/isi-yalitim-sistem-yapistiricisi" target="_blank" rel="noopener">Yapıştırıcı</a> · <a href="https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/sivalar/isi-yalitim-sistem-sivasi" target="_blank" rel="noopener">Sistem sıvası</a> · <a href="https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/kaplamalar/mineral-kaplama-ince-tane-doku" target="_blank" rel="noopener">İnce tane kaplama</a> · <a href="https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/kaplamalar/mineral-kaplama-kum-doku" target="_blank" rel="noopener">Kum doku kaplama</a> · <a href="https://www.dalmacyali.com.tr/sistemlerimiz-ve-urunlerimiz/isi-yalitim-urunlerimiz/fileler/donati-filesi-s160" target="_blank" rel="noopener">S160 file</a>. Dübel yoğunluğu, fire ve bindirme payı bu hesaplayıcının açıkça gösterilen varsayımlarıdır.</p></details></div>
+        }
+        else { <div class="empty-state"><h2>Bilgileri kontrol edin</h2><p>Geçerli alan ve malzeme seçimi yaptıktan sonra maliyeti hesaplayabilirsiniz.</p></div> }
+        </section>
+    </div>
+</div>

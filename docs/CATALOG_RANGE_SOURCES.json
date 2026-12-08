@@ -1,0 +1,916 @@
+{
+  "products": [
+    {
+      "sku": "EXP-PNT-02",
+      "anchor": "BYA-001",
+      "name": "Parmak Rulo Yedeği 10 cm 2'li",
+      "type": "Yardımcı Malzeme",
+      "price": 75,
+      "stock": 50,
+      "query": "parmak rulo yedeği 10 cm 2li",
+      "source": "Wałek malarski zapas Maxprofi 10 cm runo 6 mm - 2 szt. HARDY - KAEM - Zestawy malarskie (https://mrowka.com.pl/produkt/walek-malarski-zapas-maxprofi-10-cm-runo-6-mm-2-szt-hardy-5905061063856.html)",
+      "imageUrl": "https://mrowka.com.pl/files/InfoverProduct/2h/m403j0lqd35o/Photos/4a8e5pm0lqd35o/ShowWebp_walek-malarski-zapas-maxprofi-10-cm-runo-6-mm---2-szt--hardy_1.webp"
+    },
+    {
+      "sku": "EXP-PNT-03",
+      "anchor": "BYA-001",
+      "name": "Teleskopik Boya Rulosu Sapı 2 m",
+      "type": "Yardımcı Malzeme",
+      "price": 225,
+      "stock": 35,
+      "query": "teleskopik boya rulo sapı 2 metre",
+      "source": "Cabo Extensor Para Pintura | Mercado Livre (https://lista.mercadolivre.com.br/cabo-extensor-para-pintura)",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_949437-MLB85363287853_052025-E-cabo-extensor-para-pintura-20mt-telescopico-aco-tigre.webp"
+    },
+    {
+      "sku": "EXP-PNT-04",
+      "anchor": "BYA-001",
+      "name": "Boya Koruma Örtüsü 4×5 m",
+      "type": "Yardımcı Malzeme",
+      "price": 65,
+      "stock": 80,
+      "query": "boya koruma örtüsü 4x5 metre",
+      "source": "Sam Prof Afdekfolie HDPE 7mµ - Voor 22.00 uur besteld, morgen in huis! (https://www.werkenmetmerken.nl/nl/sam_prof_afdekfolie_hdpe_7m/p/45317)",
+      "imageUrl": "https://cdn.werkenmetmerken.nl/img/5400997119337-t-800x533.png"
+    },
+    {
+      "sku": "EXP-PNT-01",
+      "anchor": "BYA-001",
+      "name": "Boya Tavası 25 cm",
+      "type": "Yardımcı Malzeme",
+      "price": 85,
+      "stock": 60,
+      "query": "boya tavası 25 cm",
+      "source": "Bandeja para Pintura e Cola - Cinza - Loja Atelier Livia Viti (https://loja.atelierliviaviti.com.br/ferramentas/bandeja-para-pintura-e-cola-cinza)",
+      "imageUrl": "https://images.tcdn.com.br/img/img_prod/1168686/bandeja_para_pintura_e_cola_cinza_2_20260121074623_24333bf833d9.jpg"
+    },
+    {
+      "sku": "EXP-PNT-08",
+      "anchor": "BYA-001",
+      "name": "DYO Sentetik Tiner 1 L",
+      "brand": "DYO",
+      "type": "Tiner",
+      "price": 195,
+      "stock": 35,
+      "query": "DYO sentetik tiner 1 litre",
+      "source": "Dyo Boya - Sentetik Tiner (https://fiyatdeposu.com/dyo-boya-sentetik-tiner)",
+      "imageUrl": "https://fiyatdeposu.com/image/cache/catalog/URUNGRUPLARI/tiner-inceltici-dyo-boya-sentetik-tiner-550x550h.png"
+    },
+    {
+      "sku": "EXP-PNT-07",
+      "anchor": "BYA-001",
+      "name": "Matkap İçin Boya Karıştırıcı Uç",
+      "type": "Yardımcı Malzeme",
+      "price": 170,
+      "stock": 35,
+      "query": "matkap boya karıştırıcı uç",
+      "source": "Epoksi Karıştırma Çubuğu Boya Karıştırma Çubuğu Macun Çimento Boya Karıştırıcı Aparatı Matkap Chuck ile Karışımlar İçin Epoksi Reçine Lateks Yağlı Boya uygun fiyatlı satın alın - fiyat, ücretsiz teslimat, fotoğraflarla gerçek yorumlar - Joom (https://www.joom.com/tr/products/661246f4fdd62201c337f7e5)",
+      "imageUrl": "https://img.joomcdn.net/fcb759220817c47e556332bea643f1a5ff88153e_original.jpeg"
+    },
+    {
+      "sku": "EXP-PNT-05",
+      "anchor": "BYA-001",
+      "name": "120 Kum Zımpara Kağıdı 5'li",
+      "type": "Yardımcı Malzeme",
+      "price": 90,
+      "stock": 60,
+      "query": "120 kum zımpara kağıdı",
+      "source": "Ürün - Sia 1913 Su Zımparası 120 Kum - 1 Adet (https://www.nalburiyesepeti.com/urun/sia-su-zimparasi-120-kum-1-adet-3595)",
+      "imageUrl": "https://www.nalburiyesepeti.com/idea/ey/39/myassets/products/088/sia-su-zimparasi-120-kum-1-adet-4695_min.png?revision=1773330949"
+    },
+    {
+      "sku": "EXP-ALT-04",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Kurbağacık Anahtar 250 mm",
+      "brand": "İzeltaş",
+      "price": 950,
+      "stock": 20,
+      "query": "İzeltaş kurbağacık anahtar 250 mm",
+      "source": "İzeltaş 0600 Kurbağacık Anahtar 10\" Inch Fiyatı (https://www.tokgozler.com/izeltas-10-kurbagacik-anahtar)",
+      "imageUrl": "https://static.ticimax.cloud/cdn-cgi/image/width%3D-%2Cquality%3D85/3384/uploads/urunresimleri/buyuk/izeltas-0600-kurbagacik-anahtar-10-inc-0dc-ff.jpg"
+    },
+    {
+      "sku": "EXP-ALT-01",
+      "anchor": "ALT-001",
+      "name": "Stanley Cırcırlı Tornavida ve Bits Seti",
+      "brand": "Stanley",
+      "price": 1190,
+      "stock": 25,
+      "query": "Stanley cırcırlı tornavida bits seti",
+      "source": "Cdiscount (https://www.cdiscount.com/bricolage/outillage/tournevis-porte-embouts-a-cliquet-stanley-0-63-0/f-166010205-063022.html)",
+      "imageUrl": "https://www.cdiscount.com/pdt2/0/2/2/1/700x700/063022/rw/tournevis-porte-embouts-a-cliquet-stanley-0-63-0.jpg"
+    },
+    {
+      "sku": "EXP-ALT-02",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Yan Keski 160 mm",
+      "brand": "İzeltaş",
+      "price": 690,
+      "stock": 30,
+      "query": "İzeltaş yan keski 160 mm",
+      "source": "İzeltaş Yan Keski Opak (https://www.7ayapimarket.com.tr/izeltas-yan-keski-opak-160-mm-11044)",
+      "imageUrl": "https://static.ticimax.cloud/35243/uploads/urunresimleri/buyuk/izeltas-yan-keski-opak-160-mm-f-5729.jpg"
+    },
+    {
+      "sku": "EXP-ALT-05",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Alyan Anahtar Takımı 9 Parça",
+      "brand": "İzeltaş",
+      "price": 790,
+      "stock": 30,
+      "query": "İzeltaş 9 parça alyan anahtar takımı",
+      "source": "İzeltaş Altı Köşe Allen Anahtar Takımı Uzun Boy 10'lu - Fiyatı, Yorumları (https://www.trendyol.com/izeltas/izeltas-10-lu-allen-anahtar-takimi-alti-kose-p-77338686)",
+      "imageUrl": "https://cdn.dsmcdn.com/ty57/product/media/images/20210119/4/55019850/131715817/0/0_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-ALT-03",
+      "anchor": "ALT-001",
+      "name": "İzeltaş Düz Kargaburun 160 mm",
+      "brand": "İzeltaş",
+      "price": 720,
+      "stock": 25,
+      "query": "İzeltaş kargaburun 160 mm",
+      "source": "İzeltaş Kargaburun Fiyatları ve Çeşitleri - Trendyol (https://www.trendyol.com/izeltas-kargaburun-x-b109147-c105704)",
+      "imageUrl": "https://cdn.dsmcdn.com/ty1680/prod/QC/20250520/10/cc3ef773-5bea-31d9-b58a-225db45a4ba4/1_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-PNT-06",
+      "anchor": "BYA-001",
+      "name": "Metal Spatula 10 cm",
+      "type": "Yardımcı Malzeme",
+      "price": 120,
+      "stock": 50,
+      "query": "metal spatula 10 cm",
+      "source": "Espatula Aco Inox Atlas 10,2cm 6155/16 - Loja diCasa (https://www.dicasanet.com.br/produto/espatula-aco-inox-atlas-10-2cm-6155-16-73416)",
+      "imageUrl": "https://lojadicasa.fbitsstatic.net/img/p/espatula-aco-inox-atlas-10-2cm-6155-16-73416/259925.jpg?h=1200&qs=ignore&v=202509151117&w=1200"
+    },
+    {
+      "sku": "EXP-ALT-08",
+      "anchor": "ALT-001",
+      "name": "Stanley Marangoz Gönyesi 300 mm",
+      "brand": "Stanley",
+      "price": 490,
+      "stock": 25,
+      "query": "Stanley marangoz gönye 300 mm",
+      "source": "Stanley 12\" Combination Try Square – GIGATOOLS Industrial Center (https://www.gigatools.ph/products/stanley-12-combination-try-square?variant=44829485498600)",
+      "imageUrl": "https://www.gigatools.ph/cdn/shop/files/STANLEYCOMBTRYSQUARE_1.jpg?v=1695603803"
+    },
+    {
+      "sku": "EXP-ALT-10",
+      "anchor": "ALT-001",
+      "name": "Stanley Maket Bıçağı 18 mm",
+      "brand": "Stanley",
+      "price": 320,
+      "stock": 40,
+      "query": "Stanley maket bıçağı 18 mm",
+      "source": "Stanley Afbreekmes SM 18mm (https://www.kitxpert.nl/stanley-afbreekmes-sm-18mm.html)",
+      "imageUrl": "https://cdn.webshopapp.com/shops/139312/files/425744733/650x650x2/stanley-afbreekmes-sm-18mm.jpg"
+    },
+    {
+      "sku": "EXP-HRD-03",
+      "anchor": "GNL-003",
+      "name": "Şeffaf Koruyucu İş Gözlüğü",
+      "price": 110,
+      "stock": 50,
+      "query": "şeffaf koruyucu iş gözlüğü",
+      "source": "Baymax S400 Protective Work Glasses Transparent- Trendyol (https://www.trendyol.com/en/baymax/s400-protective-work-glasses-transparent-p-54695681)",
+      "imageUrl": "https://cdn.dsmcdn.com/mnresize/420/620/ty999/product/media/images/prod/SPM/PIM/20230916/10/646f7d9c-09b8-3471-82e8-da519d0dab13/1_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-HRD-05",
+      "anchor": "GNL-003",
+      "name": "Pirinç Asma Kilit 40 mm",
+      "price": 185,
+      "stock": 50,
+      "query": "pirinç asma kilit 40 mm",
+      "source": "Serrurerie - Cdiscount Bricolage (https://www.cdiscount.com/bricolage/securite-domotique/stanley-cadenas-en-laiton-massif-anse-longue/f-1662006-per4008496828098.html)",
+      "imageUrl": "https://www.cdiscount.com/pdt2/0/9/8/1/550x550/per4008496828098/rw/stanley-cadenas-en-laiton-massif-anse-longue.jpg"
+    },
+    {
+      "sku": "EXP-HRD-06",
+      "anchor": "GNL-003",
+      "name": "Çelik Kapı Menteşesi 2'li",
+      "price": 145,
+      "stock": 40,
+      "query": "çelik kapı menteşesi",
+      "source": "SOHO SOHO Yaprak Menteşe Paslanmaz Çelik 304 Kalite 101.6x76x3mm (https://www.kancaonline.com/soho-yaprak-mentese-paslanmaz-celik-304-kalite-101.6x76x3mm)",
+      "imageUrl": "https://static.ticimax.cloud/cdn-cgi/image/width%3D540%2Cquality%3D85%2Cformat%3Dwebp/12629/Uploads/UrunResimleri/buyuk/soho-yaprak-mentese-paslanmaz-celik-30-da9dbd.jpg"
+    },
+    {
+      "sku": "EXP-HRD-04",
+      "anchor": "GNL-003",
+      "name": "Ayarlanabilir İş Kulaklığı",
+      "price": 290,
+      "stock": 25,
+      "query": "gürültü önleyici iş kulaklığı",
+      "source": "Radio orejera con diadema WorkTunes Pro FM HRXS220A 3M PELTOR, comprar online (https://www.sekureco.eu/es/auriculares-antiruido-electronicos/4295-radio-orejera-con-diadema-worktunes-pro-fm-hrxs220a-3m-peltor.html)",
+      "imageUrl": "https://www.sekureco.eu/9622-superlarge_default/radio-orejera-con-diadema-worktunes-pro-fm-hrxs220a-3m-peltor.jpg"
+    },
+    {
+      "sku": "EXP-HRD-07",
+      "anchor": "GNL-003",
+      "name": "Saten Oda Kapı Kolu Takımı",
+      "price": 390,
+      "stock": 35,
+      "query": "saten oda kapı kolu takımı",
+      "source": "ALÜ. LERZAN ROZETLİ NİKEL SATEN ODA KAPI KOLU (https://icinhirdavat.com/alu-lerzan-rozetli-nikel-saten-oda-kapi-kolu-6006-0002-nik-oda-21219-p-21219)",
+      "imageUrl": "https://icinhirdavat.com/images/8699971410332.jpg"
+    },
+    {
+      "sku": "EXP-HRD-02",
+      "anchor": "GNL-003",
+      "name": "Toz Maskesi 5'li Paket",
+      "price": 95,
+      "stock": 60,
+      "query": "toz maskesi 5li",
+      "source": "Nuisance Dust Mask, 5-Pack (https://www.industrialpro.net/forney-55971-nuisance-dust-mask-5-pack)",
+      "imageUrl": "https://www.industrialpro.net/site/Images/Product%20Thumbnails/55971_01.jpg"
+    },
+    {
+      "sku": "EXP-HRD-09",
+      "anchor": "GNL-003",
+      "name": "Mobilya Koruyucu Keçe Ped 24'lü",
+      "price": 55,
+      "stock": 70,
+      "query": "mobilya keçe ped 24lü",
+      "source": "Feltrini adesivi per Mobili Ø24mm - Grigio - Furnica (https://furnica.it/products/feltrini-adesivi-per-mobili-o24mm-grigio)",
+      "imageUrl": "https://furnica.it/cdn/shop/products/FeltriniadesiviperMobiliO24mm-Nero_Marrone_Bianco_Grigio_1dd1ad2f-3197-4c41-ad7e-9f683869204f_grande.png?v=1636976797"
+    },
+    {
+      "sku": "EXP-ALT-07",
+      "anchor": "ALT-001",
+      "name": "Stanley Tornavida Seti 6 Parça",
+      "brand": "Stanley",
+      "price": 590,
+      "stock": 35,
+      "query": "Stanley tornavida seti 6 parça",
+      "source": "Bộ tuốc nơ vít dẹp và bake 6 cây Stanley STMT66672 Chính hãng - Giá tốt | Bộ tuốc nơ vít | ketnoitieudung.vn (https://www.ketnoitieudung.vn/bo-tuoc-no-vit-dep-va-bake-6-cay-stanley-stmt66672_35006.html)",
+      "imageUrl": "https://www.ketnoitieudung.vn/data/bt7/bo-tuoc-no-vit-dep-va-bake-6-cay-stanley-stmt66672-1593754660.jpg"
+    },
+    {
+      "sku": "EXP-HRD-08",
+      "anchor": "GNL-003",
+      "name": "Plastik Kablo Bağı 200 mm 100'lü",
+      "price": 85,
+      "stock": 70,
+      "query": "kablo bağı 200 mm 100lü",
+      "source": "Brida para Cables de 200mm x 2,5mm, Brida para Cables, Bridas para Cables de 200mm, Blanca, Paquete de 100 Piezas brillar Electrónica | Walmart en línea (https://www.walmart.com.mx/ip/herramientas-manuales/brida-para-cables-de-200mm-x-2-5mm-brida-para-cables-bridas-para-cables-de-200mm-blanca-paquete-de-100-piezas-brillar-electronica/00955640297286)",
+      "imageUrl": "https://i5-mx.walmartimages.com/mg/gm/3pp/asr/777c854b-95dd-4e98-98c4-9f52450f161b.1352a2f8f732d22e4051ab84b1b85326.jpeg?odnBg=ffffff&odnHeight=2000&odnWidth=2000"
+    },
+    {
+      "sku": "EXP-ALT-09",
+      "anchor": "ALT-001",
+      "name": "Bosch Professional Kombine Pense 180 mm",
+      "brand": "Bosch Professional",
+      "price": 1190,
+      "stock": 25,
+      "query": "Bosch Professional kombine pense 180 mm",
+      "source": "زردية احترَافية متعددة الأغرَاض بتصميم احترَافي مقَاس 180 مم - Bosch Professional (https://www.bosch-professional.com/jo/ar/universal-combination-pliers-180-mm-professional-7867379-ocs-ac/)",
+      "imageUrl": "https://www.bosch-professional.com/binary/ocsmedia/optimized/767x431/o586328v82_1600A01TH7_bo_pro_u_f_1.png"
+    },
+    {
+      "sku": "EXP-HRD-12",
+      "anchor": "GNL-003",
+      "name": "Çok Cepli İş Önlüğü",
+      "price": 260,
+      "stock": 25,
+      "query": "çok cepli iş önlüğü",
+      "source": "Tablier de Menuisier | Le Tablier Du Chef (https://le-tablier-du-chef.com/collections/tablier-de-menuisier)",
+      "imageUrl": "https://le-tablier-du-chef.com/cdn/shop/files/tablier-de-menuisier-noir-704.webp?v=1738569744&width=1946"
+    },
+    {
+      "sku": "EXP-HRD-10",
+      "anchor": "GNL-003",
+      "name": "Duvar Askı Kancası 4'lü",
+      "price": 95,
+      "stock": 50,
+      "query": "duvar askı kancası 4lü",
+      "source": "Çok Amaçlı Güçlü Yapışkanlı Duvar Askısı Seti, Pratik ve Dayanıklı (4’lü) (https://www.ciceksepeti.com/cok-amacli-guclu-yapiskanli-duvar-askisi-seti-pratik-ve-dayanikli-4-lu-kcm73559250)",
+      "imageUrl": "https://cdn03.ciceksepeti.com/cicek/kcm73559250-1/L/cok-amacli-guclu-yapiskanli-duvar-askisi-seti-pratik-ve-dayanikli-4-lu-kcm73559250-f48c7b71-9ae9-4644-b026-9634f5d89055.jpg"
+    },
+    {
+      "sku": "EXP-HRD-11",
+      "anchor": "GNL-003",
+      "name": "Mikrofiber Temizlik Bezi 3'lü",
+      "price": 85,
+      "stock": 80,
+      "query": "mikrofiber temizlik bezi 3lü",
+      "source": "Parex 3 Adet Mikrofiber Temizlik Bezi 32 x 32 cm - Hızlı Fiyatı (https://www.hepsiburada.com/parex-3-adet-mikrofiber-temizlik-bezi-32-x-32-cm-hizli-kuruma-ve-renkli-tasarim-pm-zyparex2107126)",
+      "imageUrl": "https://productimages.hepsiburada.net/s/777/424-600/110001664876117.jpg"
+    },
+    {
+      "sku": "EXP-ELK-04",
+      "anchor": "ELK-001",
+      "name": "Akım Korumalı 4'lü Priz",
+      "price": 490,
+      "stock": 35,
+      "query": "akım korumalı 4lü priz",
+      "source": "GoldMaster 72800 HDMI Çıkışlı Tüplü TV Uyumlu Scart Uydu Alıcısı - Fiyatı, Yorumları (https://www.trendyol.com/goldmaster/72800-hdmi-cikisli-tuplu-tv-uyumlu-scart-uydu-alicisi-p-794314536)",
+      "imageUrl": "https://cdn.dsmcdn.com/ty672/product/media/images/20230103/10/251055405/17190295/2/2_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-ELK-05",
+      "anchor": "ELK-001",
+      "name": "Anahtarlı Fişli E27 Duy",
+      "price": 110,
+      "stock": 45,
+      "query": "anahtarlı fişli E27 duy",
+      "source": "Powermaster Prize Takılan Duy Priz Duyu E27 Duy Duvar Duyu Şebeke Duyu 220v Duy Disko Ampulü Duyu E27 Disko Duy - Fiyatı, Yorumları (https://www.trendyol.com/powermaster/prize-takilan-duy-priz-duyu-e27-duy-duvar-duyu-sebeke-duyu-220v-duy-disko-ampulu-duyu-e27-disko-duy-p-373315277)",
+      "imageUrl": "https://cdn.dsmcdn.com/ty1356/product/media/images/prod/QC/20240610/15/ce9174e7-a6fc-3d7b-87e8-fcc60cb328e4/1_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-ELK-01",
+      "anchor": "ELK-001",
+      "name": "LED Ampul E27 6 W",
+      "price": 65,
+      "stock": 80,
+      "query": "LED ampul e27 6w",
+      "source": "Noas 6 W E-27 Duy 6500K Beyaz Işık Mini Led Ampul Fiyatı (https://www.hepsiburada.com/noas-6-w-e-27-duy-6500k-beyaz-isik-mini-led-ampul-yl95-0702-t-pm-HBC00004LWFHN)",
+      "imageUrl": "https://productimages.hepsiburada.net/s/432/424-600/110000464500866.jpg"
+    },
+    {
+      "sku": "EXP-ELK-03",
+      "anchor": "ELK-001",
+      "name": "Beyaz LED Şerit 5 m",
+      "price": 220,
+      "stock": 40,
+      "query": "beyaz LED şerit 5 metre",
+      "source": "Kanlux LEDS-B 4.8W/M IP00-CW 24518 5M Flexible LED Strip 12V Under Cabinet Shelf 5905339245182 | eBay UK (https://www.ebay.co.uk/itm/144161498581)",
+      "imageUrl": "https://i.ebayimg.com/images/g/S-4AAOSwDqZhHk00/s-l400.jpg"
+    },
+    {
+      "sku": "EXP-ELK-02",
+      "anchor": "ELK-001",
+      "name": "LED Projektör 20 W",
+      "price": 390,
+      "stock": 30,
+      "query": "LED projektör 20w",
+      "source": "Яндекс Маркет (https://market.yandex.ru/search?text=%D0%BF%D1%80%D0%BE%D0%B6%D0%B5%D0%BA%D1%82%D0%BE%D1%80+led+220+%D0%B2+20+%D0%B2%D1%82)",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/4449143/img_id7668626089233001474.jpeg/orig"
+    },
+    {
+      "sku": "EXP-ELK-06",
+      "anchor": "ELK-001",
+      "name": "USB-C Şarj Adaptörü 20 W",
+      "price": 290,
+      "stock": 40,
+      "query": "USB C şarj adaptörü 20w",
+      "source": "PTTAVM: Apple 15 pro 20w Usb-C Power Adaptör-MHJE3TU/A Redington (Türkiye Garantili) (https://www.pttavm.com/apple-15-pro-20w-usb-c-power-adaptor-mhje3tu-a-redington-turkiye-garantili-p-744809742)",
+      "imageUrl": "https://cdn-s3.pttavm.com/pimages/592/744/809/657b793862e27.jpeg"
+    },
+    {
+      "sku": "EXP-ELK-08",
+      "anchor": "ELK-001",
+      "name": "Elektrik Kontrol Kalemi",
+      "price": 75,
+      "stock": 60,
+      "query": "elektrik kontrol kalemi tornavida",
+      "source": "BOSCH VT/SL3 Kontrol Kalemi (1600A02ND8) Fiyatı ● Online Yapı Market ● EnsarShop.com (https://www.ensarshop.com/urun/bosch-vt-sl3-kontrol-kalemi-1600a02nd8)",
+      "imageUrl": "https://www.ensarshop.com/idea/kc/70/myassets/products/636/voltagetester-sl-3-1600a02nd8-dyn.jpg?revision=1749023980"
+    },
+    {
+      "sku": "EXP-ELK-09",
+      "anchor": "ELK-001",
+      "name": "Yapışkanlı Kablo Kanalı 2 m",
+      "price": 95,
+      "stock": 50,
+      "query": "yapışkanlı kablo kanalı 2 metre",
+      "source": "Ducto Canal Autoadhesivo 20x10mm 2mts Electrocanal Pvc -aym Color Blanco | Cuotas sin interés (https://www.mercadolibre.com.uy/ducto-canal-autoadhesivo-20x10mm-2mts-electrocanal-pvc-aym-color-blanco/p/MLU53053241)",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_979509-MLU107347049509_022026-P.webp"
+    },
+    {
+      "sku": "EXP-ELK-07",
+      "anchor": "ELK-001",
+      "name": "PVC Elektrik İzolasyon Bandı",
+      "price": 35,
+      "stock": 100,
+      "query": "PVC elektrik izolasyon bandı",
+      "source": "Купити Ізоляційна стрічка ПВХ Panasonic 0.125x18мм 20м Чорна WCMT20BKARJ для електроізоляції, захисту та маркування проводів і кабелів WCMT20BKARJ в інтернет магазині Elektro-aktiv (https://elektro-aktiv.com/izoliatsiina-strichka-pvkh-panasonic-0.125x18mm-20m-chorna-wcmt20bkarj-dlia-elektroizoliatsii-zakhystu-ta-markuvannia-provodiv-i-kabeliv/)",
+      "imageUrl": "https://elektro-aktiv.com/content/images/30/1124x1280l80mc0/83322908631979.png"
+    },
+    {
+      "sku": "EXP-TST-01",
+      "anchor": "TST-001",
+      "name": "Taharet Musluğu Hortumu 50 cm",
+      "price": 145,
+      "stock": 50,
+      "query": "taharet musluğu hortumu 50 cm",
+      "source": "Hms Klozet Flex Bağlantı Seti 50 CM Krom Fiyatları ve Özellikleri (https://www.n11.com/urun/hms-klozet-flex-baglanti-seti-50-cm-52752820)",
+      "imageUrl": "https://n11scdn.akamaized.net/a1/602_857/16/57/94/06/IMG-7508340447409335082.jpg"
+    },
+    {
+      "sku": "EXP-ELK-10",
+      "anchor": "ELK-001",
+      "name": "Dijital Priz Zamanlayıcı",
+      "price": 420,
+      "stock": 25,
+      "query": "dijital priz zamanlayıcı",
+      "source": "Zaman Saatli Priz (https://teknomidi.com/zaman-saatli-priz-ka452)",
+      "imageUrl": "https://teknomidi.com/Resimler/Urunler/CT-9182_PRIZ_TIP_DIJITAL_ZAMAN_SAATI1_4020.jpg?v=27.5.2025+19%3A37%3A00"
+    },
+    {
+      "sku": "EXP-TST-04",
+      "anchor": "TST-001",
+      "name": "Ayarlanabilir Duş Başlığı Askısı",
+      "price": 110,
+      "stock": 45,
+      "query": "ayarlanabilir duş başlığı duvar askısı",
+      "source": "Serbia – Support mural réglable pour pommeau de douche – Chrome sur plastique – Fixation universelle avec vis – Longueur ajustable 50cm (https://www.manomano.fr/p/support-mural-reglable-pour-pommeau-de-douche-72598645)",
+      "imageUrl": "https://cdn.manomano.com/support-douche-sans-percage-colle-3m-support-pommeau-de-douche-universel-reglable-45-support-douchette-mural-charge-jusqua-18-kg-pour-pommeau-de-douche-douchette-salle-de-bain-chrome-nb2k0svj-P-41631113-161281975_1.jpg"
+    },
+    {
+      "sku": "EXP-TST-02",
+      "anchor": "TST-001",
+      "name": "Körüklü Lavabo Sifonu",
+      "price": 190,
+      "stock": 40,
+      "query": "körüklü lavabo sifonu",
+      "source": "SPİRAL LAVABO HORTUMU KÖRÜKLÜ SİFON (GIRTLAK ) ₺ 68.11 (https://zelega.com.tr/spiral-lavabo-hortumu-koruklu-sifon--girtlak--)",
+      "imageUrl": "https://cdn.myikas.com/images/e8409cab-9c6b-4674-ab76-7a65c5b313a2/d3ea9279-0108-4aee-ba80-ab1e318b4dcd/image_3840.webp"
+    },
+    {
+      "sku": "EXP-TST-07",
+      "anchor": "TST-001",
+      "name": "Rezervuar Şamandırası",
+      "price": 290,
+      "stock": 30,
+      "query": "rezervuar şamandırası",
+      "source": "Siamp – Robinet flotteur latéral 3/8\" en thermoplastique – Débit 9,6 L/min – Pression 0,5 à 6 bars – Compatible réservoirs WC (https://www.manomano.fr/p/wc-robinet-flotteur-standard-m3-8-lateral-siamp-30-1000-07-110532)",
+      "imageUrl": "https://cdn.manomano.com/images/images_products/261713/L/1151787_1.jpg"
+    },
+    {
+      "sku": "EXP-TST-05",
+      "anchor": "TST-001",
+      "name": "PTFE Teflon Tesisat Bandı",
+      "price": 35,
+      "stock": 100,
+      "query": "PTFE teflon tesisat bandı",
+      "source": "Griffon | Cinta PTFE (https://www.griffon.eu/es-es/productos/griffon-cinta-ptfe-estandar-rollo-12m-x-12mm)",
+      "imageUrl": "https://www.griffon.eu/getoptimizedimage/08f050c1-aa9e-494b-abc3-0271766b283b/G-SA-PTFEdin-6150016-PTFE-Tape-DIN-open?height=1186&siteName=Griffon&width=1280"
+    },
+    {
+      "sku": "EXP-TST-08",
+      "anchor": "TST-001",
+      "name": "Paslanmaz Lavabo Süzgeci",
+      "price": 65,
+      "stock": 65,
+      "query": "paslanmaz lavabo süzgeci",
+      "source": "sítko do dřezu 7,5 - Heureka.cz (https://www.heureka.cz/?h%5Bfraze%5D=s%C3%ADtko+do+d%C5%99ezu+7%2C5)",
+      "imageUrl": "https://img-cdn.heureka.group/v1/52c6fd4c-8a79-43be-818f-ea918f74731b.jpg?height=400&width=400"
+    },
+    {
+      "sku": "EXP-TST-03",
+      "anchor": "TST-001",
+      "name": "Üç Fonksiyonlu El Duşu Başlığı",
+      "price": 250,
+      "stock": 35,
+      "query": "3 fonksiyonlu duş başlığı",
+      "source": "Ahlez Kare 3 Fonksiyonlu Yüksek Basınçlı Ayarlanabilir Duş Başlığı - Fiyatı, Yorumları (https://www.trendyol.com/ahlez/kare-3-fonksiyonlu-yuksek-basincli-ayarlanabilir-dus-basligi-p-846385451)",
+      "imageUrl": "https://cdn.dsmcdn.com/ty1518/product/media/images/prod/QC/20240902/23/c1f0fdc0-6f54-32c5-a51b-2d1785cb2f25/1_org_zoom.jpg"
+    },
+    {
+      "sku": "EXP-TST-10",
+      "anchor": "TST-001",
+      "name": "Mafsallı Musluk Ucu Aparatı",
+      "price": 170,
+      "stock": 40,
+      "query": "mafsallı musluk ucu aparatı",
+      "source": "Rallonge de robinet pivotante universelle, aérateur d'évier - 2 modes, bras universel multifonction anti-éclaboussures pour cuisine et salle de bain | Leroy Merlin (https://www.leroymerlin.fr/produits/rallonge-de-robinet-pivotante-universelle-aerateur-evier-2-modes-bras-universel-multifonction-anti-eclaboussures-pour-cuisine-et-salle-de-bain-96244207.html)",
+      "imageUrl": "https://media.adeo.com/mkp/1c375d92794d68e0d1037fa575557a45/media.jpg?fit=bounds&format=jpg&height=650&quality=80&width=650"
+    },
+    {
+      "sku": "EXP-TST-09",
+      "anchor": "TST-001",
+      "name": "Musluk Conta Tamir Seti",
+      "price": 85,
+      "stock": 60,
+      "query": "musluk conta tamir seti",
+      "source": "Faucet Rubber Washers Garden Hose Gasket Assortment Kit 158 Pcs | eBay (https://www.ebay.com/itm/355497457920)",
+      "imageUrl": "https://i.ebayimg.com/images/g/FbwAAOSwKedl3g61/s-l1600.jpg"
+    },
+    {
+      "sku": "EXP-YLT-01",
+      "anchor": "YLT-001",
+      "name": "Alüminyum Folyo Isı Yalıtım Şiltesi",
+      "price": 95,
+      "stock": 100,
+      "unit": 4,
+      "query": "alüminyum folyo ısı yalıtım şiltesi",
+      "source": "Folimpex termoizolacijska folija 5 x 0,95 x 10 mm - www.kame (https://www.kamenik-eu.si/Folimpex-termoizolacijska-folija-5-x-095-x-10-mm)",
+      "imageUrl": "https://www.kamenik-eu.si/img/24674/12551462011/12551462011.webp"
+    },
+    {
+      "sku": "EXP-YLT-03",
+      "anchor": "YLT-001",
+      "name": "XPS Isı Yalıtım Levhası 3 cm",
+      "price": 130,
+      "stock": 100,
+      "unit": 4,
+      "query": "XPS ısı yalıtım levhası 3cm",
+      "source": "XPS изолация- 3 см (10.5 м2 в пакет) - 125/60 - EUROFISI ➤ на топ цена ➤ dshome.bg (https://www.dshome.bg/xps-fibran/xps-izolaciya-3-sm-105-m2-v-paket-12560-eurofisi)",
+      "imageUrl": "https://www.dshome.bg/uploads/products/product_modal/092/xps-izolatsiya-3-sm-105-m2-v-paket-12560-eurofisi-product_modal-cc6e8e92-b71b880d6565.webp"
+    },
+    {
+      "sku": "EXP-YLT-05",
+      "anchor": "YLT-001",
+      "name": "Kendinden Yapışkanlı Bitümlü Tamir Bandı",
+      "price": 290,
+      "stock": 40,
+      "query": "kendinden yapışkanlı bitümlü tamir bandı",
+      "source": "MEM Bitumen-Band 10 cm | Sonderpreis Baumarkt (https://www.sonderpreis-baumarkt.de/renovieren-und-wohnen/renovierungsbedarf/kleben-und-dichten/mem-bitumen-band-10-cm-171600118.html)",
+      "imageUrl": "https://www.sonderpreis-baumarkt.de/on/demandware.static/-/Sites-spb_master/default/dw68411520/01/10/09/80/1100980.jpg"
+    },
+    {
+      "sku": "EXP-YLT-04",
+      "anchor": "YLT-001",
+      "name": "Yapışkanlı Akustik Ses Yalıtım Süngeri",
+      "price": 210,
+      "stock": 60,
+      "unit": 4,
+      "query": "yapışkanlı akustik ses yalıtım süngeri",
+      "source": "Mantar Kauçuk Levha - Ses Yalıtım Sistemi - Ses Yalıtım Süngerleri | Akustik Kontrol - Parke Altı Ses Yalıtımı (https://www.akustikkontrol.com/mantar-kaucuk-levha/)",
+      "imageUrl": "https://www.akustikkontrol.com/wp-content/uploads/2023/01/kendinden-yapiskanli-akustik-sunger.jpg"
+    },
+    {
+      "sku": "EXP-YLT-08",
+      "anchor": "YLT-001",
+      "name": "Alüminyum Folyo Yalıtım Bandı",
+      "price": 145,
+      "stock": 50,
+      "query": "alüminyum folyo yalıtım bandı",
+      "source": "Alüminyum Folyo Bant Sızdırmazlık 48mm x 25 Metre Buhar Kesici Özellik Klima Tesisat Neme Dayanıklı İzolasyon AGMair Agm Havalandırma (https://www.ciceksepeti.com/aluminyum-folyo-bant-sizdirmazlik-48mm-x-25-metre-buhar-kesici-ozellik-klima-tesisat-neme-dayanikli-izolasyon-agmair-agm-havalandirma-kcm96322332)",
+      "imageUrl": "https://cdn03.ciceksepeti.com/cicek/kcm96322332-1/L/aluminyum-folyo-bant-sizdirmazlik-48mm-x-25-metre-buhar-kesici-ozellik-klima-tesisat-neme-dayanikli-izolasyon-agmair-agm-havalandirma-kcm96322332-1-39dfd760eb874447b015d2eb1fb3a924.jpg"
+    },
+    {
+      "sku": "EXP-TST-06",
+      "anchor": "TST-001",
+      "name": "Batarya Fleks Bağlantı Hortumu 40 cm",
+      "price": 125,
+      "stock": 50,
+      "query": "batarya fleks hortum 40 cm",
+      "source": "Shopee Singapore | Cheaper, Faster On Shopee (https://shopee.sg/Flexible-hose-Flexible-Stainless-Woven-Faucet-40cm-i.281237716.27687669458)",
+      "imageUrl": "https://down-sg.img.susercontent.com/file/sg-11134201-22100-3km6w3dptoivb6"
+    },
+    {
+      "sku": "EXP-BGL-02",
+      "anchor": "BGL-001",
+      "name": "Çelik Dübel ve Civata Seti",
+      "price": 150,
+      "stock": 45,
+      "query": "çelik dübel civata seti",
+      "source": "Carbon Steel M20 Anchor Bolt with Nuts - Carbon Steel Anchor Bolt and Anchor Bolt A325 (https://gtbolt.en.made-in-china.com/product/GFzTUBclIaAJ/China-Carbon-Steel-M20-Anchor-Bolt-with-Nuts.html)",
+      "imageUrl": "https://image.made-in-china.com/202f0j00fiYlwMmdlNRg/Carbon-Steel-M20-Anchor-Bolt-with-Nuts.webp"
+    },
+    {
+      "sku": "EXP-BGL-05",
+      "anchor": "BGL-001",
+      "name": "Plastik Kablo Kroşesi 100'lü",
+      "price": 55,
+      "stock": 70,
+      "query": "plastik kablo kroşesi 100lü",
+      "source": "Sekiz8 60 Adet Kablo Sabitleyici Düzenleyici Duvar Fayans Cam Kablo Tutucu Yapışkanlı Organizer Klipsler - Fiyatı, Yorumları (https://www.trendyol.com/sekiz8/60-adet-kablo-sabitleyici-duzenleyici-duvar-fayans-cam-kablo-tutucu-yapiskanli-organizer-klipsler-p-862330238)",
+      "imageUrl": "https://cdn.dsmcdn.com/mnresize/420/620/ty1571/prod/QC/20240926/22/38fbe383-ce23-37b4-ab2b-4022628a05e1/1_org.jpg"
+    },
+    {
+      "sku": "EXP-BGL-01",
+      "anchor": "BGL-001",
+      "name": "Metal Matkap Ucu Seti 5 Parça",
+      "price": 190,
+      "stock": 50,
+      "query": "metal matkap ucu seti 5 parça",
+      "source": "BLACK+DECKER 5件式HSS金屬鑽頭組｜五金工具｜特力屋．特力屋線上購物 (https://www.trplus.com.tw/p/000329230)",
+      "imageUrl": "https://pcm3.trplus.com.tw/1000x1000/sys-master/productImages/hcc/h18/11552243154974/000000000000329230-gallery-01-20221202145019309.jpg"
+    },
+    {
+      "sku": "EXP-BGL-04",
+      "anchor": "BGL-001",
+      "name": "M8 Düz Pul 50'li",
+      "price": 65,
+      "stock": 60,
+      "query": "M8 düz pul",
+      "source": "Flat Washers - M8 (https://www.electric-center.co.uk/flat-washers-m8-398067483.html)",
+      "imageUrl": "https://www.electric-center.co.uk/media/catalog/product/cache/c2ceb06fe415c2131951cd44ee9f6192/A/C/AC777680_ProductImage_01_1.jpg"
+    },
+    {
+      "sku": "EXP-YLT-07",
+      "anchor": "YLT-001",
+      "name": "Sürme Su Yalıtım Malzemesi 5 kg",
+      "price": 690,
+      "stock": 25,
+      "query": "sürme su yalıtım malzemesi 5 kg",
+      "source": "ISOPOWER (https://mantofly.com/)",
+      "imageUrl": "https://www.mantofly.com/images/product/4050810603104-978-3-1_1.png"
+    },
+    {
+      "sku": "EXP-ZMN-02",
+      "anchor": "ZMN-001",
+      "name": "Seramik Seviyeleme Klipsi 100'lü",
+      "price": 160,
+      "stock": 45,
+      "query": "seramik seviyeleme klipsi 100lü",
+      "source": "Clips de nivellement pour carrelage Solid Repamine | Leroy Merlin (https://www.leroymerlin.fr/produits/clips-de-nivellement-pour-carrelage-solid-repamine-85336531.html)",
+      "imageUrl": "https://media.adeo.com/mkp/4680c5a70d6778bb7629a9b1ed6c07d7/media.png?fit=bounds&format=jpg&height=650&quality=80&width=650"
+    },
+    {
+      "sku": "EXP-CMT-02",
+      "anchor": "CMT-001",
+      "name": "Alçı Tamir Macunu 1 kg",
+      "price": 95,
+      "stock": 60,
+      "query": "alçı tamir macunu 1 kg",
+      "source": "Badem10 1 KG Duvar Tamir Dolgusu Macunu Zemin Alçı Sıva Fiyatı (https://www.hepsiburada.com/1-kg-duvar-tamir-dolgusu-macunu-zemin-alci-siva-derin-bosluk-doldurucu-sizinti-onleyici-giderici-pm-HBC000077E6WO)",
+      "imageUrl": "https://productimages.hepsiburada.net/s/777/424-600/110000800407137.jpg"
+    },
+    {
+      "sku": "EXP-CMT-01",
+      "anchor": "CMT-001",
+      "name": "Alçı Sıva 25 kg",
+      "price": 190,
+      "stock": 50,
+      "unit": 2,
+      "query": "alçı sıva 25 kg torba",
+      "source": "ბათქაში ABS 25 კგ - პირველი პირი - Grossmann (https://grossmann.ge/products/bat-k-ashi-abs-25-kg-pirveli-piri)",
+      "imageUrl": "https://grossmann.ge/cdn/shop/files/1588432156_full.jpg?v=1761208817&width=800"
+    },
+    {
+      "sku": "EXP-BGL-03",
+      "anchor": "BGL-001",
+      "name": "M6 Alyan Başlı Civata 20'li",
+      "price": 95,
+      "stock": 50,
+      "query": "M6 alyan başlı civata",
+      "source": "Pernos Allen M6 Cabeza Cilíndrica Plateado - Pack de 10 unidades (https://www.cimech3d.cl/producto/perno-allen-m6-cabeza-cilindrica-plateado-pack-10-uni-diferentes-largos/?srsltid=AfmBOootxII1nh4Z2Vg018kFfFks08hqbUTwarhBoKrdPjmtwETuwX16)",
+      "imageUrl": "https://www.cimech3d.cl/wp-content/uploads/2023/05/perno-m6.webp"
+    },
+    {
+      "sku": "EXP-ZMN-01",
+      "anchor": "ZMN-001",
+      "name": "Ahşap Desenli Yer Seramiği 20×120 cm",
+      "price": 590,
+      "stock": 80,
+      "unit": 4,
+      "query": "ahşap desenli yer seramiği 20x120",
+      "source": "20x120 cm NATURA WOOD PINE YER SERAMİĞİ (https://www.firsatseramik.com.tr/20x120-cm-natura-wood-pine-yer-seramigi)",
+      "imageUrl": "https://static.ticimax.cloud/10514/uploads/urunresimleri/buyuk/20x120-cm-natura-wood-pine-yer-seramig--982b-.jpg"
+    },
+    {
+      "sku": "EXP-ZMN-04",
+      "anchor": "ZMN-001",
+      "name": "Laminat Parke Altı Şiltesi 2 mm",
+      "price": 45,
+      "stock": 200,
+      "unit": 4,
+      "query": "laminat parke altı şilte 2mm",
+      "source": "Laminate Flooring Underlay 2mm Foam Roll 10m2 - Virtual Plastics Ltd. (https://www.virtualplastics.co.uk/products/laminate-flooring-underlay-5mm-thick-5m2-pack-copy)",
+      "imageUrl": "https://www.virtualplastics.co.uk/cdn/shop/files/Underlay2mmHeaderV2_2048x.jpg?v=1725539046"
+    },
+    {
+      "sku": "EXP-ZMN-03",
+      "anchor": "ZMN-001",
+      "name": "Seramik Derz Artısı 3 mm 100'lü",
+      "price": 55,
+      "stock": 60,
+      "query": "seramik derz artısı 3mm",
+      "source": "DTA 3mm Tile Cross Spacers - 10000 Pack - Bunnings Australia (https://www.bunnings.com.au/dta-3mm-tile-cross-spacers-10000-pack_p0069525)",
+      "imageUrl": "https://delivery.bunningscontenthub.bunnings.com.au/api/public/content/ca423bbdf93a4e6d96245bc665f427b5?v=5048b6b9"
+    },
+    {
+      "sku": "EXP-YLT-02",
+      "anchor": "YLT-001",
+      "name": "Cam Yünü Çatı Şiltesi",
+      "price": 140,
+      "stock": 100,
+      "unit": 4,
+      "query": "cam yünü çatı şiltesi",
+      "source": "Ursa GEO Glaswolle Dachdämmung 160 mm 032,mit Rieselschutz (2131822) ab 49,80 € | Preisvergleich bei idealo.de (https://www.idealo.de/preisvergleich/OffersOfProduct/201701555_-geo-glaswolle-dachdaemmung-160-mm-032-mit-rieselschutz-2131822-ursa.html)",
+      "imageUrl": "https://cdn.idealo.com/folder/Product/201701/5/201701555/s1_produktbild_max/ursa-geo-glaswolle-dachdaemmung-160-mm-032-mit-rieselschutz-2131822.jpg"
+    },
+    {
+      "sku": "EXP-HRD-01",
+      "anchor": "GNL-003",
+      "name": "Nitril Kaplı İş Eldiveni Bir Çift",
+      "price": 65,
+      "stock": 100,
+      "query": "nitril kaplı iş eldiveni",
+      "imageUrl": "https://cdn.cimri.io/image/560x560/beybi-pn810-nitril-poly-gri-siyah-12li-eldiven_923976856.jpg",
+      "source": "https://www.cimri.com/is-eldiveni/"
+    },
+    {
+      "sku": "EXP-ALT-06",
+      "anchor": "ALT-001",
+      "name": "Stanley El Testeresi 450 mm",
+      "brand": "Stanley",
+      "price": 620,
+      "stock": 25,
+      "query": "Stanley el testeresi 450 mm",
+      "imageUrl": "https://id.stanleytools.global/ASIA/PRODUCT/IMAGES/HIRES/STHT20370-1/STHT20370-1_1.jpg?resize=530x530",
+      "source": "https://id.stanleytools.global/products/perkakas-tangan/gergaji-tangan/gergaji-tangan-kayu"
+    },
+    {
+      "sku": "EXP-YLT-06",
+      "anchor": "YLT-001",
+      "name": "EPDM Kapı Pencere Fitili 3 m",
+      "price": 75,
+      "stock": 60,
+      "query": "EPDM kapı pencere fitili 3 metre",
+      "imageUrl": "https://cdn.myikas.com/images/090fccf0-a16e-4b50-b882-09c10893983f/eeb3c8a6-bcb1-4007-8940-9dd1c4c699f2/image_3840.webp",
+      "source": "https://badem10.com/kapi-pencere-fitili-soguk-izolasyon-bandi-kahverengi-2x3-6-metre"
+    }
+  ],
+  "paints": [
+    {
+      "key": "FILLI-PRIMER",
+      "url": "https://www.filliboya.com/urun/momento-donusum-astari",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/MOMENTO_DONUSUM_ASTARI.png"
+      ]
+    },
+    {
+      "key": "FILLI-SYNPRIMER",
+      "url": "https://www.filliboya.com/urun/sentomaxx-sentetik-astar",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/SENTOMAXXASTAR.png"
+      ]
+    },
+    {
+      "key": "FILLI-EXTERIOR",
+      "url": "https://www.filliboya.com/urun/aqusto-silan",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/AQUSTOSILAN.png"
+      ]
+    },
+    {
+      "key": "FILLI-ANTIPAS",
+      "url": "https://www.filliboya.com/urun/sentomaxx-antipas",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/sentomaxx_sentetik_antipas.png"
+      ]
+    },
+    {
+      "key": "FILLI-CEILING",
+      "url": "https://www.filliboya.com/urun/betakril-tavan",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/BETAKRIL_TAVAN_n6k8uc.png"
+      ]
+    },
+    {
+      "key": "FILLI-OIL",
+      "url": "https://www.filliboya.com/urun/filli-boya-yagli-boya-parlak_15LT",
+      "status": 200,
+      "images": [
+        "https://www.filliboya.com/uploads/fillli-boya-yagli-parlak.png"
+      ]
+    },
+    {
+      "key": "DYO-CEILING",
+      "url": "https://dekoratif.dyo.com.tr/urunler/ic-cephe-urunler/dyo-tavan-boyasi",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/dyo-ic-cephe-urunler--6.png"
+      ]
+    },
+    {
+      "key": "DYO-PRIMER",
+      "url": "https://dekoratif.dyo.com.tr/urunler/astarlar-macunlar-ve-tinerler/gecis-astari",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/astar-macun-tiner--5.png"
+      ]
+    },
+    {
+      "key": "DYO-SYNPRIMER",
+      "url": "https://dekoratif.dyo.com.tr/urunler/astarlar-macunlar-ve-tinerler/kivastar-sentetik-astar",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/astar-macun-tiner--14.png"
+      ]
+    },
+    {
+      "key": "DYO-ANTIPAS",
+      "url": "https://dekoratif.dyo.com.tr/urunler/astarlar-macunlar-ve-tinerler/antipas",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/astar-macun-tiner--9.png"
+      ]
+    },
+    {
+      "key": "DYO-EXTERIOR",
+      "url": "https://dekoratif.dyo.com.tr/urunler/dis-cephe-urunler/akromax",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/dyo-dis-cephe-urunler.png"
+      ]
+    },
+    {
+      "key": "DYO-OIL",
+      "url": "https://dekoratif.dyo.com.tr/urunler/ahsap-ve-metal-boyalari/dyolux",
+      "status": 200,
+      "images": [
+        "https://dekoratif.dyo.com.tr/uploads/2020/06/ahsap-ve-metal-boyalar.png"
+      ]
+    },
+    {
+      "key": "POLISAN-PRIMER",
+      "url": "https://www.kansaipolisan.com/transfer-astari_p70",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/Transfer_Astari_7906b.png",
+        "https://www.kansaipolisan.com/Content/Files/Brut-Beton-Astari_335f7.png",
+        "https://www.kansaipolisan.com/Content/Files/DolguluAstar_9eae1.png",
+        "https://www.kansaipolisan.com/Content/Files/PerlaMacun_f889d.png",
+        "https://www.kansaipolisan.com/Content/Files/&#x15F;effaf_tr_55eb3.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    },
+    {
+      "key": "POLISAN-SYNPRIMER",
+      "url": "https://www.kansaipolisan.com/primera-sentetik-astar_p177",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/Primera_SentetikAstar_ba56c.png",
+        "https://www.kansaipolisan.com/Content/Files/Perla_Sera_Antipas_ec09e.png",
+        "https://www.kansaipolisan.com/Content/Files/super-macun-limited_f7906.png",
+        "https://www.kansaipolisan.com/Content/Files/epoksi-light-macun_ec540.png",
+        "https://www.kansaipolisan.com/Content/Files/Marine-Marine-Anti-Aging-PU-Yat-Macunu-14_c8512.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    },
+    {
+      "key": "POLISAN-ANTIPAS",
+      "url": "https://www.kansaipolisan.com/primera-antipas_p178",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/Primera_Antipas_5c631.png",
+        "https://www.kansaipolisan.com/Content/Files/Perla_Sera_Antipas_ec09e.png",
+        "https://www.kansaipolisan.com/Content/Files/Primera_SentetikAstar_ba56c.png",
+        "https://www.kansaipolisan.com/Content/Files/super-macun-limited_f7906.png",
+        "https://www.kansaipolisan.com/Content/Files/Marine-Marine-Anti-Aging-PU-Armuz-Dolgu-Macunu_1caf8.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    },
+    {
+      "key": "POLISAN-OIL",
+      "url": "https://www.kansaipolisan.com/primera-parlak_p188",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/Primera_Parlak_fb170.png",
+        "https://www.kansaipolisan.com/Content/Files/PLS 441 PRIMERA PARLAK PIKTOLAR 80-01_d3c77.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 441 PRIMERA PARLAK PIKTOLAR 80-02_f49f1.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 441 PRIMERA PARLAK PIKTOLAR 80-03_2d636.jpg",
+        "https://www.kansaipolisan.com/Content/Files/epoart_98651.png",
+        "https://www.kansaipolisan.com/Content/Files/Polimetal_Hammer_7c398.png",
+        "https://www.kansaipolisan.com/Content/Files/X1_TR_1aca3.png",
+        "https://www.kansaipolisan.com/Content/Files/x1-anti-aging-kokusuz-parlak-varak_6f372.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    },
+    {
+      "key": "POLISAN-CEILING",
+      "url": "https://www.kansaipolisan.com/elegans-extra-tavan_p125",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/elegans-extra-tavan_b925e.png",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-06_1fc28.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-03_43ee4.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-04_c403a.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-05_b1b41.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-07_669d2.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PLS 254 ELEGANS EXTRA TAVAN PIKTOLAR 80-02_cc19f.jpg",
+        "https://www.kansaipolisan.com/Content/Files/PerlaTavan_7ff72.png",
+        "https://www.kansaipolisan.com/Content/Files/tavan-ultra_f7cfb.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    },
+    {
+      "key": "POLISAN-EXTERIOR",
+      "url": "https://www.kansaipolisan.com/exelans-extra-duz_p15550",
+      "status": 200,
+      "images": [
+        "https://www.kansaipolisan.com/Content/Files/extraduz_0c5ad.png",
+        "https://www.kansaipolisan.com/Content/Files/mat__e1d51.jpg",
+        "https://www.kansaipolisan.com/Content/Files/uv-direnci-yuksek__041fc.jpg",
+        "https://www.kansaipolisan.com/Content/Files/kendi-kendini-temizleme__31f72.jpg",
+        "https://www.kansaipolisan.com/Content/Files/kolay-yayilim__19f2f.jpg",
+        "https://www.kansaipolisan.com/Content/Files/garanti_fde57.png",
+        "https://www.kansaipolisan.com/Content/Files/Perla_Desen_Kat_ea8af.png",
+        "https://www.kansaipolisan.com/Content/Files/akrilikduz_6cdf0.png",
+        "https://www.kansaipolisan.com/Content/Files/v11-1_45d37_d3588.png",
+        "https://www.kansaipolisan.com/Content/Files/exelans-resista_692a1.png",
+        "https://www.kansaipolisan.com/Content/Files/boyaci-sadakat-programi-2024_c3fea.png"
+      ]
+    }
+  ],
+  "palettes": [
+    "https://www.filliboya.com/renkler/dis-cephe-renkleri",
+    "https://www.filliboya.com/uploads/1200x1200-filli-boya-sentetik-kartela-renkleri-brosur.pdf",
+    "https://dekoratif.dyo.com.tr/renkler/sentetik-grubu-renklerimiz",
+    "https://dekoratif.dyo.com.tr/renkler/dis-cephe-renklerimiz",
+    "https://www.kansaipolisan.com/FikirAtolyesi/GetEKartelaDetay?kategoriId=1063",
+    "https://www.kansaipolisan.com/FikirAtolyesi/GetEKartelaDetay?kategoriId=8"
+  ]
+}

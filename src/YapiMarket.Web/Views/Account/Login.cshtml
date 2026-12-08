@@ -1,0 +1,15 @@
+@model LoginViewModel
+@{ ViewData["Title"] = "Giriş yap"; }
+<section class="shell account-layout">
+    <div class="account-intro"><p class="eyebrow">KALDIĞINIZ YERDEN DEVAM EDİN</p><h1>İyi işler,<br />burada başlar.</h1><p>YapıMarket hesabınıza giriş yapın, bir sonraki projeniz için ihtiyacınız olanları keşfedin.</p><a class="text-link" asp-controller="Products" asp-action="Index">Ürünlere göz at ↗</a></div>
+    <div class="account-panel"><p class="eyebrow">TEKRAR HOŞ GELDİNİZ</p><h2>Giriş yap</h2><p class="muted">Hesabınız yok mu? <a asp-action="Register">Hesap oluşturun.</a></p>
+        <form asp-action="Login" method="post" class="account-form">
+            <input asp-for="ReturnUrl" type="hidden" />
+            <div asp-validation-summary="ModelOnly" class="validation-message" role="alert"></div>
+            <label asp-for="Email"></label><input asp-for="Email" type="email" autocomplete="username" maxlength="256" /><span asp-validation-for="Email"></span>
+            <label asp-for="Password"></label><input asp-for="Password" autocomplete="current-password" maxlength="128" /><span asp-validation-for="Password"></span>
+            <label class="remember-me"><input asp-for="RememberMe" /><span>Beni hatırla</span></label>
+            <button class="button-primary" type="submit">Giriş yap ↗</button>
+        </form>
+    </div>
+</section>

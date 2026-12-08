@@ -1,0 +1,2 @@
+@model int?
+<a class="cart-nav" asp-controller="Cart" asp-action="Index" aria-label="@(Model.HasValue ? $"Sepetim, {Model.Value} ürün çeşidi" : "Sepet servisi geçici olarak kullanılamıyor")"><svg class="icon"><use href="#i-cart" /></svg><span class="cart-label">Sepetim</span><span class="cart-count">@(Model?.ToString() ?? "!")</span></a>

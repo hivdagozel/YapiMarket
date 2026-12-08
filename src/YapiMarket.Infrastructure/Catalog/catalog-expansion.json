@@ -1,0 +1,410 @@
+{
+  "paints": [
+    {
+      "key": "FILLI-MOMENTO",
+      "brand": "Filli Boya",
+      "name": "Momento Silan İç Cephe Boyası 7,5 L",
+      "price": 1890,
+      "stock": 25,
+      "image": "/images/products/filli-momento-silan.png",
+      "colors": [
+        {
+          "name": "KIRIK BEYAZ",
+          "code": "KIRIK BEYAZ",
+          "hex": "#FBFAF5",
+          "source": "https://www.filliboya.com/renk/kirik-beyaz"
+        },
+        {
+          "name": "KUM BEYAZI",
+          "code": "KUM BEYAZI",
+          "hex": "#EEEDEB",
+          "source": "https://www.filliboya.com/renk/kum-beyazi"
+        },
+        {
+          "name": "ANDEZİT 10",
+          "code": "ANDEZİT 10",
+          "hex": "#EEF2F3",
+          "source": "https://www.filliboya.com/renk/andezit-10"
+        },
+        {
+          "name": "ANDEZİT 35",
+          "code": "ANDEZİT 35",
+          "hex": "#92979C",
+          "source": "https://www.filliboya.com/renk/andezit-35"
+        },
+        {
+          "name": "ANDEZİT 40",
+          "code": "ANDEZİT 40",
+          "hex": "#DDE0DF",
+          "source": "https://www.filliboya.com/renk/andezit-40"
+        },
+        {
+          "name": "LÜLETAŞI",
+          "code": "LÜLETAŞI",
+          "hex": "#F0ECE7",
+          "source": "https://www.filliboya.com/renk/luletasi"
+        },
+        {
+          "name": "SİS BULUTU",
+          "code": "SİS BULUTU",
+          "hex": "#ECE6DB",
+          "source": "https://www.filliboya.com/renk/sis-bulutu"
+        },
+        {
+          "name": "İPEKSİ 35",
+          "code": "İPEKSİ 35",
+          "hex": "#ECF0F1",
+          "source": "https://www.filliboya.com/renk/ipeksi-35"
+        },
+        {
+          "name": "HASIR 110",
+          "code": "HASIR 110",
+          "hex": "#EAC8A9",
+          "source": "https://www.filliboya.com/renk/hasir-110"
+        },
+        {
+          "name": "ATLAS",
+          "code": "ATLAS",
+          "hex": "#91D4EF",
+          "source": "https://www.filliboya.com/renk/atlas"
+        },
+        {
+          "name": "KAKTÜS 55",
+          "code": "KAKTÜS 55",
+          "hex": "#9BBCA1",
+          "source": "https://www.filliboya.com/renk/kaktus-55"
+        },
+        {
+          "name": "KEHRİBAR 60",
+          "code": "KEHRİBAR 60",
+          "hex": "#C5985B",
+          "source": "https://www.filliboya.com/renk/kehribar-60"
+        }
+      ]
+    },
+    {
+      "key": "DYO-DINAMIK",
+      "brand": "DYO",
+      "name": "Dinamik İpek Mat İç Cephe Boyası 7,5 L",
+      "price": 1690,
+      "stock": 25,
+      "image": "/images/products/dyo-dinamik.png",
+      "colors": [
+        {
+          "name": "SİS BEYAZI",
+          "code": "7125",
+          "hex": "#FCF8ED",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "TÜLDEN",
+          "code": "1071",
+          "hex": "#FAF8EF",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "KUMSAL",
+          "code": "2251",
+          "hex": "#FAF2DD",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "MELTEM",
+          "code": "0141",
+          "hex": "#EEE6DE",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "ALAÇATI",
+          "code": "7252",
+          "hex": "#E2DECC",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "BELCE BEJİ",
+          "code": "0355",
+          "hex": "#E8DFC8",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "SALDA KUMU",
+          "code": "0447",
+          "hex": "#E9EAE0",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "BUZ GÜMÜŞÜ",
+          "code": "7565",
+          "hex": "#E1E0DE",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "İNCİ GRİ",
+          "code": "0749",
+          "hex": "#DEDECF",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "TOZ DUMAN",
+          "code": "7194",
+          "hex": "#BDB8AE",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "YOSUN YEŞİLİ",
+          "code": "9062",
+          "hex": "#CFDEC4",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        },
+        {
+          "name": "TOZ MAVİ",
+          "code": "6280",
+          "hex": "#96A1AA",
+          "source": "https://dekoratif.dyo.com.tr/renkler/2025-renk-kartelasi-ic-cephe"
+        }
+      ]
+    },
+    {
+      "key": "POLISAN-ELEGANS",
+      "brand": "Polisan",
+      "name": "Elegans Extra Mat İç Cephe Boyası 7,5 L",
+      "price": 1790,
+      "stock": 25,
+      "image": "/images/products/polisan-elegans.png",
+      "colors": [
+        {
+          "name": "Yalın Beyaz",
+          "code": "1570/Cİ-6381",
+          "hex": "#D7D0C3",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Yeni Kuğu",
+          "code": "6610/Cİ-6610",
+          "hex": "#E3DDD4",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Doğal Bej",
+          "code": "1640/Cİ-6481",
+          "hex": "#C2B9AF",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Sahra Beji",
+          "code": "060/Cİ-6342",
+          "hex": "#D6CAB9",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Gizemli Bej",
+          "code": "1620/Cİ-6214",
+          "hex": "#B4ACA8",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Romans",
+          "code": "1500/Cİ-6431",
+          "hex": "#D1C9C4",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Elegan Gri",
+          "code": "4004/Cİ-6205",
+          "hex": "#686362",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Sabah Sisi",
+          "code": "4001/Cİ-6202",
+          "hex": "#D0CAC4",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Yeni Bulut",
+          "code": "6730/Cİ-6730",
+          "hex": "#CFD0CE",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Buz Beyazı",
+          "code": "079/Cİ-7341",
+          "hex": "#DDDBC1",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Yeni Nil",
+          "code": "6700/Cİ-6700",
+          "hex": "#E4E0D4",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        },
+        {
+          "name": "Şampanya",
+          "code": "229/Cİ-7182",
+          "hex": "#EAD2B0",
+          "source": "https://www.kansaipolisan.com/fikir-atolyesi/e-kartela"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "sku": "PRO-BOS-001",
+      "name": "Bosch Professional SL 6,5×125 mm Düz Tornavida",
+      "brand": "Bosch Professional",
+      "price": 490,
+      "stock": 30,
+      "page": "https://www.bosch-professional.com/tr/tr/tornavida-sl-6-5x125-mm-profesyonel-7867337-ocs-ac/",
+      "image": "/images/products/pro-bos-001.png"
+    },
+    {
+      "sku": "PRO-BOS-002",
+      "name": "Bosch Professional SL 5,5×100 mm Düz Tornavida",
+      "brand": "Bosch Professional",
+      "price": 440,
+      "stock": 35,
+      "page": "https://www.bosch-professional.com/tr/tr/tornavida-sl-5-5x100-mm-profesyonel-7867338-ocs-ac/",
+      "image": "/images/products/pro-bos-002.png"
+    },
+    {
+      "sku": "PRO-BOS-003",
+      "name": "Bosch Professional Katlanır Maket Bıçağı",
+      "brand": "Bosch Professional",
+      "price": 1090,
+      "stock": 25,
+      "page": "https://www.bosch-professional.com/tr/tr/katlanir-maket-bicagi-profesyonel-7867321-ocs-ac/",
+      "image": "/images/products/pro-bos-003.webp"
+    },
+    {
+      "sku": "PRO-BOS-004",
+      "name": "Bosch Professional Su Terazisi 60 cm",
+      "brand": "Bosch Professional",
+      "price": 1590,
+      "stock": 20,
+      "page": "https://www.bosch-professional.com/tr/tr/su-terazisi-60-cm-profesyonel-7867330-ocs-ac/",
+      "image": "/images/products/pro-bos-004.png"
+    },
+    {
+      "sku": "PRO-BOS-005",
+      "name": "Bosch Professional Su Terazisi 120 cm",
+      "brand": "Bosch Professional",
+      "price": 2290,
+      "stock": 15,
+      "page": "https://www.bosch-professional.com/tr/tr/su-terazisi-120-cm-profesyonel-7867331-ocs-ac/",
+      "image": "/images/products/pro-bos-005.png"
+    },
+    {
+      "sku": "PRO-IZL-001",
+      "name": "İzeltaş Opak Seri Kombine Pense 180 mm",
+      "brand": "İzeltaş",
+      "price": 850,
+      "stock": 35,
+      "page": "https://izeltas.com.tr/urunler/boru-anahtarlari-ve-penseler/penseler/3020-kombine-pense-opak-seri/",
+      "image": "/images/products/pro-izl-001.png"
+    },
+    {
+      "sku": "PRO-IZL-002",
+      "name": "İzeltaş Kraft Seri Kombine Pense 180 mm",
+      "brand": "İzeltaş",
+      "price": 990,
+      "stock": 25,
+      "page": "https://izeltas.com.tr/urunler/kategori/boru-anahtarlari-ve-penseler/penseler/",
+      "image": "/images/products/pro-izl-002.png"
+    },
+    {
+      "sku": "PRO-IZL-003",
+      "name": "İzeltaş Ağır Tip Kombine Pense 180 mm",
+      "brand": "İzeltaş",
+      "price": 1120,
+      "stock": 20,
+      "page": "https://izeltas.com.tr/urunler/boru-anahtarlari-ve-penseler/penseler/3030-kombine-pense-agir-tip-celik-tel-icin/",
+      "image": "/images/products/pro-izl-003.png"
+    },
+    {
+      "sku": "PRO-IZL-004",
+      "name": "İzeltaş Pro El Aleti Seti 5 Parça",
+      "brand": "İzeltaş",
+      "price": 2490,
+      "stock": 18,
+      "page": "https://izeltas.com.tr/urunler/genel-el-aletleri/setler-izeltas/pro-set-5-parca/",
+      "image": "/images/products/pro-izl-004.png"
+    },
+    {
+      "sku": "PRO-IZL-005",
+      "name": "İzeltaş Kraft Pense Seti 3 Parça",
+      "brand": "İzeltaş",
+      "price": 2690,
+      "stock": 18,
+      "page": "https://izeltas.com.tr/urunler/genel-el-aletleri/setler-izeltas/kraft-pense-seti-3-parca/",
+      "image": "/images/products/pro-izl-005.png"
+    },
+    {
+      "sku": "PRO-IZL-006",
+      "name": "İzeltaş Tesviyeci Çekiç 500 g",
+      "brand": "İzeltaş",
+      "price": 640,
+      "stock": 30,
+      "page": "https://izeltas.com.tr/urunler/keski-ve-cekicler/cekicler/5800-tesviyeci-cekic/",
+      "image": "/images/products/pro-izl-006.png"
+    },
+    {
+      "sku": "PRO-STN-001",
+      "name": "Stanley PowerLock Şerit Metre 5 m",
+      "brand": "Stanley",
+      "price": 790,
+      "stock": 40,
+      "page": "https://www.stanleytools.com/product/33-158/powerlock-5-m-16-ft-x-19-mm-tape",
+      "image": "/images/products/stanley.jpg"
+    }
+  ],
+  "photos": {
+    "CMT-001": "/images/products/cement.webp",
+    "CMT-002": "/images/products/plaster.jpg",
+    "CMT-003": "/images/products/mortar.jpg",
+    "CMT-004": "/images/products/grout.png",
+    "BYA-001": "/images/products/whitepaint.jpg",
+    "BYA-002": "/images/products/graypaint.jpg",
+    "BYA-003": "/images/products/primer.jpg",
+    "BYA-004": "/images/products/silicone.jpg",
+    "YLT-001": "/images/products/foam.jpg",
+    "YLT-002": "/images/products/wool.webp",
+    "YLT-003": "/images/products/membrane.jpg",
+    "YLT-004": "/images/products/tape.jpg",
+    "TST-001": "/images/products/pipe.png",
+    "TST-002": "/images/products/elbowopen.jpg",
+    "TST-003": "/images/products/valve.jpg",
+    "TST-004": "/images/products/pvc.jpg",
+    "ELK-001": "/images/products/cable.png",
+    "ELK-002": "/images/products/socket.png",
+    "ELK-003": "/images/products/switch.jpg",
+    "ELK-004": "/images/products/bulb.jpg",
+    "ALT-001": "/images/products/hammer.jpg",
+    "ALT-002": "/images/products/screwdrivers.jpg",
+    "ALT-003": "/images/products/measure.jpg",
+    "ALT-004": "/images/products/wrench.jpg",
+    "ZMN-001": "/images/products/tile.jpg",
+    "ZMN-002": "/images/products/whitetile.jpg",
+    "ZMN-003": "/images/products/parquet.jpg",
+    "ZMN-004": "/images/products/skirting.jpg",
+    "BGL-001": "/images/products/screws40.jpg",
+    "BGL-002": "/images/products/plugs.jpg",
+    "BGL-003": "/images/products/nuts.jpg",
+    "BGL-004": "/images/products/bracket.webp",
+    "GNL-001": "/images/products/extension.png",
+    "GNL-002": "/images/products/bulb.jpg",
+    "GNL-003": "/images/products/batteries.jpg",
+    "GNL-005": "/images/products/brush.jpg",
+    "GNL-006": "/images/products/masking.jpg",
+    "GNL-007": "/images/products/touchpaint.png",
+    "GNL-008": "/images/products/weatherstrip.jpg",
+    "GNL-009": "/images/products/draft.jpg",
+    "GNL-010": "/images/products/pliers.jpg",
+    "GNL-012": "/images/products/screwset.jpg",
+    "GNL-013": "/images/products/aerator.jpg",
+    "GNL-014": "/images/products/hose.webp",
+    "GNL-015": "/images/products/gun.jpg",
+    "GNL-016": "/images/products/doubletape.jpg",
+    "GNL-004": "/images/stitch/paint-roller.png",
+    "GNL-011": "/images/products/pro-bos-003.webp"
+  }
+}
