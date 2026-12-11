@@ -4,6 +4,8 @@ Bu düzen kalıcı hosting değildir. Yerel uygulama, parola korumalı Cloudflar
 
 ## Erişim ve veri ayrımı
 
+Kullanıcının daha sonraki açık isteğiyle şirket bağlantısındaki ortak giriş penceresi kaldırılmıştır. `Demo:RequireAccessPassword=false` bu kapıyı devre dışı bırakır; varsayılan değer `true` olarak kalır. Demo ortamı ve ayrı veritabanları korunur. Mağazanın müşteri oturumu ve Admin yetkilendirmesi etkilenmez. Bu durumda bağlantıya sahip herkes katalog ve üyelik ekranlarını görebilir.
+
 - `Demo:AccessPassword` tanımlanınca bütün HTTP yolları ortak HTTP Basic erişim kapısından geçer. Kullanıcı adı `demo`, parola dış yapılandırmadan gelir. Bu kapı mağazadaki müşteri/yönetici oturumunun yerine geçmez.
 - Uygulama `Production` ortamında çalıştırılır. Yerel tünelden gelen HTTPS bilgisi varsayılan güvenilir proxy sınırlarıyla işlenir. Hata ayrıntıları dışarı açılmaz.
 - Şirket gösterimi `YapiMarketCompanyDemo` SQL veritabanını, Redis mantıksal veritabanı 1'i ve RabbitMQ `company-demo` sanal sunucusunu kullanır. Mevcut geliştirme kayıtları üzerinde gösterim yapılmaz.

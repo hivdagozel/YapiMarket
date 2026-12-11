@@ -27,7 +27,8 @@ app.UseForwardedHeaders(new ForwardedHeadersOptions
 {
     ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto
 });
-if (companyDemo) app.UseMiddleware<DemoAccessMiddleware>();
+if (companyDemo && builder.Configuration.GetValue("Demo:RequireAccessPassword", true))
+    app.UseMiddleware<DemoAccessMiddleware>();
 
 if (companyDemo && builder.Configuration.GetValue<bool>("Demo:InitializeDatabase"))
 {
