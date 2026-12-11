@@ -93,7 +93,7 @@ public static class DependencyInjection
             });
             bus.UsingRabbitMq((context, rabbit) =>
             {
-                rabbit.Host(configuration["Rabbit:Host"] ?? "localhost", (ushort)(configuration.GetValue<int?>("Rabbit:Port") ?? 5673), "/", host =>
+                rabbit.Host(configuration["Rabbit:Host"] ?? "localhost", (ushort)(configuration.GetValue<int?>("Rabbit:Port") ?? 5673), configuration["Rabbit:VirtualHost"] ?? "/", host =>
                 {
                     host.Username(configuration["Rabbit:User"] ?? "yapimarket");
                     host.Password(configuration["Rabbit:Password"] ?? throw new InvalidOperationException("Rabbit:Password ayarı gereklidir."));
